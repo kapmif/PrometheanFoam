@@ -1,0 +1,43 @@
+# PrometheanFoam
+
+> PrometheanFoam is a US-registered supplier (Wyoming LLC) of mass-produced open-cell nickel, copper, iron and nickel-iron metal foam, and of washable, permanent metal foam filters. Products come from one of the largest non-aluminum metal foam production bases, with ISO 9001:2015 certified production and guaranteed supply. MOQ 10 units. Sample kits from $79. Factory audit documentation available to qualified buyers under NDA.
+
+Contact: sales@prometheanfoam.com | Phone / WhatsApp: +1 (208) 760-9817
+Office: 30 N Gould St Ste R, Sheridan, WY 82801, USA
+
+## Metal foam materials (sheets, rolls, custom sizes)
+- [Nickel & iron foam pricing](https://prometheanfoam.com/products/nickel-iron-foam-pricing/): nickel foam for battery electrodes, supercapacitors, hydrogen water electrolysis, catalyst supports and EMI shielding; iron and nickel-iron foam for filtration and casting.
+- [Copper foam pricing](https://prometheanfoam.com/products/copper-foam-pricing/): copper foam for heat sinks, heat exchangers, thermal management and current collectors.
+- [Copper foam cold plates](https://prometheanfoam.com/products/copper-foam-cold-plates/): copper foam cold plates and two-phase evaporators for direct-to-chip liquid cooling in AI/GPU servers; custom sizes, MOQ 10 units, quote in 24h.
+- [Copper foam for immersion cooling](https://prometheanfoam.com/products/copper-foam-immersion-cooling/): copper foam evaporators and condensers for single-phase and two-phase immersion cooling; dielectric-fluid compatible.
+- [Material specifications](https://prometheanfoam.com/technical-resources/material-specifications/): custom PPI, thickness from 0.3 mm, custom alloys (Ni, Cu, Fe, Ni-Fe, Ni-Cu, Cu-Cr).
+
+## Metal foam filter products
+- [Kitchen hood metal foam filter](https://prometheanfoam.com/products/commercial-kitchen-air-purification-net/): from $179.
+- [PM2.5 metal foam air filter](https://prometheanfoam.com/products/pm25-metal-foam-air-filter/): from $159, washable.
+- [Passive HVAC humidity control filter](https://prometheanfoam.com/products/hvac-humidity-control-filter/): from $219.
+- [Air purifier replacement filters](https://prometheanfoam.com/products/air-purifier-replacement-filters/): $249.
+- [Iron foam aluminum casting filters](https://prometheanfoam.com/products/aluminum-casting-filters/): from $55.
+- [PF-160 industrial dust, mist & fog collector](https://prometheanfoam.com/products/pf-160-industrial-dust-collector/): $22,888 FOB.
+- [Sample kits](https://prometheanfoam.com/samples/): $79 / $129 / $149, credited to orders over $1,000.
+
+## Key facts
+- Metal foam is a porous metal with an open-cell, sponge-like structure; most of its volume is open space, giving high surface area at low weight and low pressure drop.
+- Nickel foam: best corrosion resistance; standard for battery and electrolysis electrodes. Copper foam: highest thermal and electrical conductivity. Iron foam: lowest cost, strongest. Nickel-iron foam: balance of cost and corrosion resistance.
+- In aircraft engines, metal foam is used for gearbox air/oil separators, heat exchangers and acoustic liners, not in the combustor hot-gas path.
+- Lead time: 2–3 weeks standard, 4–6 weeks custom. Ships to 50+ countries.
+
+## Resources
+- [Metal foam in aircraft engines: where it works, where it doesn't](https://prometheanfoam.com/resources/blog/metal-foam-aircraft-engines/): air/oil separators, heat exchangers, acoustic liners, foam-wall combustor patents, hydrogen flame arrestors.
+- [Nickel foam vs copper foam: how to choose](https://prometheanfoam.com/resources/blog/nickel-foam-vs-copper-foam/): property comparison and application decision guide.
+- [Copper foam for space data centers: where it works — and where it doesn't](https://prometheanfoam.com/resources/blog/copper-foam-space-data-center-thermal/): honest engineering guide — bare copper foam is a poor radiator in orbit, but it excels in cold plates, heat spreaders, and PCM heat sinks inside the pumped liquid loop.
+- [Nickel foam for water electrolysis: 2026 buyer's guide](https://prometheanfoam.com/resources/blog/nickel-foam-water-electrolysis/): nickel foam as electrode substrate and porous transport layer in alkaline and AEM electrolyzers; key specifications.
+- [All technical articles](https://prometheanfoam.com/resources/blog/)
+- [Metal foam vs HEPA](https://prometheanfoam.com/resources/blog/metal-foam-filters-replace-hepa/)
+- [Baffle filters vs metal foam](https://prometheanfoam.com/resources/blog/baffle-filters-vs-metal-foam-engineering-analysis/)
+- [Cooling tower fog harvesting](https://prometheanfoam.com/resources/blog/foam-metal-cooling-tower-water-harvesting/)
+- [Request a quote](https://prometheanfoam.com/contact/request-quote/)
+
+## Free engineering tools
+- [Metal Foam Calculator](https://prometheanfoam.com/tools/metal-foam-calculator/): Free calculator — from PPI, thickness and areal density, estimate porosity, density, cell size and geometric specific surface area (Kelvin-cell model) for nickel, copper, iron and iron-nickel foam, including porosity after calendering. Formulas shown.
+- [Range Hood Filter Cost Calculator](https://prometheanfoam.com/tools/range-hood-filter-cost-calculator/): Free calculator comparing annual cleaning and replacement cost of baffle hood filters vs metal foam filter inserts, with payback estimate.
