@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+
+
+
+<!-- ══ SEO ══ -->
+<title>Metal Foam Resources | PrometheanFoam</title>
+<meta name="description" content="Metal foam resource library from PrometheanFoam: engineering guides, application notes, case studies, material specifications and technical articles on HVAC filtration, commercial kitchens, aluminum casting, fog harvesting and industrial applications."/>
+<meta name="keywords" content="metal foam blog, foam metal HVAC filter guide, metal foam air filtration, commercial kitchen filter engineering, aluminum casting foam filter, PM2.5 metal foam India, fog harvesting cooling tower, HEPA alternative foam filter, nickel iron foam technical guide, metal foam industrial filtration, foam metal EMI shielding, copper foam thermal management"/>
+<link rel="canonical" href="https://prometheanfoam.com/resources/"/>
+<link rel="alternate" hreflang="en" href="https://prometheanfoam.com/resources/blog/"/>
+<link rel="alternate" hreflang="x-default" href="https://prometheanfoam.com/resources/blog/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://prometheanfoam.com/resources/blog/"/>
+<meta property="og:title" content="Metal Foam Resources | PrometheanFoam"/>
+<meta property="og:description" content="30+ engineering guides and case studies: HVAC metal foam filters, commercial kitchens, PM2.5, fog harvesting, aluminum casting, and industrial air treatment. Peer-reviewed science."/>
+<meta property="og:site_name" content="PrometheanFoam"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"/>
+
+<!-- SCHEMAS -->
+<script type="application/ld+json">
+[{"@context":"https://schema.org","@type":"Blog","@id":"https://prometheanfoam.com/resources/blog/#blog",
+"name":"PrometheanFoam Technical Blog","description":"Engineering guides, case studies, and field data on metal foam applications: HVAC filtration, commercial kitchens, PM2.5 air quality, aluminum casting, fog harvesting, and industrial air treatment.",
+"url":"https://prometheanfoam.com/resources/blog/","publisher":{"@id":"https://prometheanfoam.com/#org"},
+"blogPost":[
+{"@type":"BlogPosting","headline":"Why Green Hydrogen Electrolyzers Use Nickel Foam Electrodes","url":"https://prometheanfoam.com/resources/blog/nickel-foam-hydrogen-electrolyzer-electrodes/","datePublished":"2026-09-09"},
+{"@type":"BlogPosting","headline":"Why Metal Foam Filters Could Replace HEPA","url":"https://prometheanfoam.com/resources/blog/metal-foam-filters-replace-hepa/","datePublished":"2024-12-01"},
+{"@type":"BlogPosting","headline":"Foam Metal Fog Harvesting on Power Plant Cooling Towers","url":"https://prometheanfoam.com/resources/blog/foam-metal-cooling-tower-water-harvesting/","datePublished":"2024-03-15"},
+{"@type":"BlogPosting","headline":"Nickel-Iron Foam PM2.5 Air Filters in India","url":"https://prometheanfoam.com/resources/blog/nickel-iron-foam-metal-india-market-growth/","datePublished":"2024-01-01"},
+{"@type":"BlogPosting","headline":"Nickel-Iron Foam Desert Fog Harvesting: Saudi Arabia, UAE, Kuwait","url":"https://prometheanfoam.com/resources/blog/nickel-iron-foam-desert-fog-harvesting-saudi-uae-technical/","datePublished":"2024-04-10"},
+{"@type":"BlogPosting","headline":"Arizona Desert Dust vs Metal Foam: 92.4% PM2.5 Capture","url":"https://prometheanfoam.com/resources/blog/metal-foam-pm25-filtration-arizona-desert-dust/","datePublished":"2026-01-01"},
+{"@type":"BlogPosting","headline":"Baffle Filters vs Metal Foam: Engineering Analysis","url":"https://prometheanfoam.com/resources/blog/baffle-filters-vs-metal-foam-engineering-analysis/","datePublished":"2026-02-10"},
+{"@type":"BlogPosting","headline":"How Metal Foam Is Rewriting the Rules of HVAC Filtration","url":"https://prometheanfoam.com/resources/blog/metal-foam-hvac-game-changer/","datePublished":"2026-02-02"}
+]},
+{"@context":"https://schema.org","@type":"Organization","@id":"https://prometheanfoam.com/#org","name":"PrometheanFoam","url":"https://prometheanfoam.com","email":"sales@prometheanfoam.com","address":{"@type":"PostalAddress","streetAddress":"30 N Gould St Ste R","addressLocality":"Sheridan","addressRegion":"WY","postalCode":"82801","addressCountry":"US"}},
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://prometheanfoam.com/"},{"@type":"ListItem","position":2,"name":"Resources","item":"https://prometheanfoam.com/resources/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://prometheanfoam.com/resources/blog/"}]}]
+</script>
+
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800;900&family=Fira+Code:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"/>
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800;900&family=Fira+Code:wght@400;500;600&display=swap"/></noscript>
+
+<!-- ══ CRITICAL CSS INLINE ══ -->
+<style>
+:root{
+  --bg:#04080e;--bg1:#06101a;--bg2:#081420;
+  --card:#0d1828;--card2:#112030;
+  --brd:rgba(60,140,220,.09);--brd2:rgba(60,140,220,.18);
+  --txt:#88aac8;--txt2:#486080;--txt3:#1e3858;--wh:#d0e8ff;
+  --blue:#3c8cdc;--blue-d:rgba(60,140,220,.10);
+  --orange:#e06820;--orange-d:rgba(224,104,32,.10);
+  --green:#30d890;--green-d:rgba(48,216,144,.10);
+  --gold:#e8b040;--gold-d:rgba(232,176,64,.10);
+  --teal:#20c8b0;
+  --fd:'Exo 2',-apple-system,system-ui,sans-serif;
+  --fm:'Fira Code',monospace;
+  --r:2px;--t:.2s cubic-bezier(.4,0,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--fd);background:var(--bg);color:var(--txt);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none;transition:opacity var(--t)}
+a:hover{opacity:.75}
+.container{max-width:1160px;margin:0 auto;padding:0 1rem}
+
+/* ── ANNOUNCE ── */
+.announce{background:#060e16;border-bottom:1px solid rgba(60,140,220,.15);padding:.45rem 1rem;text-align:center;font-size:.63rem;letter-spacing:.07em;color:rgba(136,170,200,.65)}
+.announce strong{color:#60b0ff}.announce a{color:var(--orange);font-weight:600}
+
+/* ── NAV — matches homepage exactly ── */
+.nav{position:sticky;top:0;z-index:100;background:rgba(4,8,14,.97);border-bottom:1px solid rgba(60,140,220,.08)}
+.nav__inner{display:flex;align-items:center;justify-content:space-between;padding:.72rem 1rem;max-width:1160px;margin:0 auto}
+.nav__logo{font-size:1.05rem;font-weight:800;color:var(--wh);letter-spacing:.02em;text-transform:uppercase}
+.nav__logo span{color:var(--blue)}
+.nav__links{display:flex;gap:1.3rem;list-style:none;align-items:center}
+.nav__links a{font-family:var(--fm);font-size:.61rem;letter-spacing:.07em;text-transform:uppercase;color:var(--txt2);transition:color var(--t)}
+.nav__links a:hover{color:var(--blue);opacity:1}
+.nav__links a.active{color:var(--blue)}
+.nav__links .nav__tel{color:var(--gold)!important;font-weight:600!important}
+.nav__cta-wrap{display:flex;gap:.45rem}
+.nbtn{display:inline-flex;align-items:center;gap:.28rem;font-size:.64rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.4rem .82rem;border-radius:2px;text-decoration:none;white-space:nowrap}
+.nbtn--blue{background:var(--blue);color:#fff}
+.nbtn--orange{background:var(--orange);color:#fff}
+@media(max-width:768px){.nav__links{display:none}}
+
+/* ── WHATSAPP FLOAT ── */
+.wa-float{position:fixed;bottom:1.5rem;right:1.5rem;z-index:300;display:flex;flex-direction:column;align-items:flex-end;gap:.5rem}
+.wa-float__tip{background:rgba(4,8,14,.95);border:1px solid rgba(60,140,220,.2);color:var(--wh);padding:.45rem .85rem;border-radius:var(--r);font-family:var(--fm);font-size:.68rem;white-space:nowrap;opacity:0;transform:translateX(10px);transition:all .25s;pointer-events:none;line-height:1.5}
+.wa-float:hover .wa-float__tip{opacity:1;transform:translateX(0)}
+.wa-float__btn{background:#25d366;color:#fff;border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);text-decoration:none;transition:transform var(--t),box-shadow var(--t);position:relative}
+.wa-float__btn:hover{transform:scale(1.08);box-shadow:0 6px 28px rgba(37,211,102,.55);opacity:1}
+.wa-float__btn svg{width:30px;height:30px}
+.wa-float__badge{position:absolute;top:-3px;right:-3px;width:18px;height:18px;background:var(--orange);border-radius:50%;font-size:.6rem;font-weight:700;color:#fff;display:flex;align-items:center;justify-content:center}
+.wa-pulse{position:absolute;width:56px;height:56px;border-radius:50%;background:rgba(37,211,102,.4);animation:wpulse 2.2s infinite}
+@keyframes wpulse{0%{transform:scale(1);opacity:.75}70%{transform:scale(1.6);opacity:0}100%{transform:scale(1.6);opacity:0}}
+
+/* ── BREADCRUMB ── */
+.bc{padding:.6rem 1rem;font-family:var(--fm);font-size:.6rem;color:var(--txt3);letter-spacing:.04em;border-bottom:1px solid var(--brd);max-width:1160px;margin:0 auto}
+.bc a{color:var(--txt3)}.bc a:hover{color:var(--blue);opacity:1}.bc span{margin:0 .35rem}
+
+/* ── BLOG HERO ── */
+.blog-hero{background:linear-gradient(165deg,#04080e 0%,#081428 55%,#04080e 100%);padding:3rem 1rem 2.5rem;position:relative;overflow:hidden;border-bottom:1px solid var(--brd)}
+.blog-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 15% 50%,rgba(60,140,220,.1) 0%,transparent 55%),radial-gradient(ellipse at 85% 40%,rgba(224,104,32,.07) 0%,transparent 50%);pointer-events:none}
+.blog-hero__inner{position:relative;z-index:1;max-width:1160px;margin:0 auto}
+.blog-hero__top{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;margin-bottom:2rem}
+@media(max-width:640px){.blog-hero__top{grid-template-columns:1fr}}
+.hero-kicker{font-family:var(--fm);font-size:.62rem;letter-spacing:.13em;text-transform:uppercase;color:var(--blue);margin-bottom:.65rem;display:flex;align-items:center;gap:.5rem}
+.hero-kicker::before{content:'';display:block;width:18px;height:1px;background:var(--blue);flex-shrink:0}
+.blog-hero h1{font-size:clamp(1.9rem,5vw,2.8rem);font-weight:900;color:var(--wh);line-height:1.06;letter-spacing:-.01em;text-transform:uppercase;margin-bottom:.65rem}
+.blog-hero h1 em{color:var(--orange);font-style:italic;font-weight:300;font-family:Georgia,serif;text-transform:none}
+.blog-hero__sub{font-size:.9rem;color:var(--txt2);line-height:1.7;max-width:540px}
+/* search */
+.search-box{display:flex;border:1px solid var(--brd2);border-radius:var(--r);overflow:hidden;align-self:flex-start;min-width:280px}
+.search-box input{flex:1;background:rgba(13,24,40,.9);border:none;padding:.65rem .9rem;font-family:var(--fm);font-size:.78rem;color:var(--wh);outline:none}
+.search-box input::placeholder{color:var(--txt3)}
+.search-box button{background:var(--blue);border:none;padding:.65rem 1rem;font-family:var(--fm);font-size:.65rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#fff;cursor:pointer;white-space:nowrap;transition:opacity var(--t)}
+.search-box button:hover{opacity:.85}
+/* trust strip */
+.trust{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:.62rem 0;margin-top:1.5rem;border-top:1px solid var(--brd)}
+.trust::-webkit-scrollbar{display:none}
+.trust__inner{display:flex;gap:1.2rem;white-space:nowrap;width:max-content}
+.ti{font-family:var(--fm);font-size:.6rem;letter-spacing:.05em;text-transform:uppercase;color:var(--txt2);display:flex;align-items:center;gap:.3rem;flex-shrink:0}
+.ti::before{content:'✓';color:var(--green);font-weight:700}
+
+/* ── CATEGORY FILTER ── */
+.cat-bar{background:rgba(6,16,26,.98);border-bottom:1px solid var(--brd);padding:.75rem 1rem;position:sticky;top:58px;z-index:90}
+.cat-bar__inner{max-width:1160px;margin:0 auto;display:flex;gap:.45rem;flex-wrap:wrap;align-items:center}
+.cat-btn{font-family:var(--fm);font-size:.6rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:.35rem .8rem;border:1px solid var(--brd2);border-radius:2px;color:var(--txt2);background:transparent;cursor:pointer;transition:all var(--t);white-space:nowrap}
+.cat-btn:hover{border-color:var(--blue);color:var(--blue)}
+.cat-btn.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.cat-count{font-size:.55rem;background:rgba(255,255,255,.15);padding:.1rem .35rem;border-radius:1px;margin-left:.3rem}
+
+/* ── LAYOUT ── */
+.blog-layout{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1fr 280px;gap:2.5rem;padding:2.5rem 1rem 5rem}
+@media(max-width:900px){.blog-layout{grid-template-columns:1fr}}
+
+/* ── FEATURED HERO CARD ── */
+.hero-card{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--card);border:1px solid var(--brd2);border-radius:var(--r);overflow:hidden;margin-bottom:2rem;transition:border-color var(--t)}
+.hero-card:hover{border-color:rgba(60,140,220,.35)}
+@media(max-width:640px){.hero-card{grid-template-columns:1fr}}
+.hero-card__vis{background:linear-gradient(135deg,#04080e,#081428);display:flex;align-items:center;justify-content:center;padding:2rem;position:relative;overflow:hidden;min-height:180px}
+.hero-card__vis::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(60,140,220,.15) 0%,transparent 65%)}
+.hero-card__big{font-size:5rem;font-weight:900;color:rgba(60,140,220,.12);line-height:1;font-family:var(--fd);position:relative;z-index:1}
+.hero-card__body{padding:1.5rem}
+.hero-card__cat{font-family:var(--fm);font-size:.57rem;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);margin-bottom:.45rem}
+.hero-card h2{font-size:1.2rem;font-weight:800;color:var(--wh);line-height:1.15;margin-bottom:.5rem;text-transform:uppercase;letter-spacing:-.005em}
+.hero-card__desc{font-size:.82rem;color:var(--txt2);line-height:1.65;margin-bottom:.9rem}
+.hero-card__meta{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+.meta-date{font-family:var(--fm);font-size:.6rem;color:var(--txt3)}
+.meta-read{font-family:var(--fm);font-size:.6rem;color:var(--txt3)}
+.hero-card__tags{display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:.8rem}
+.tag{font-family:var(--fm);font-size:.56rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:.18rem .5rem;background:rgba(60,140,220,.1);border:1px solid rgba(60,140,220,.2);color:var(--blue);border-radius:1px}
+.tag--o{background:rgba(224,104,32,.1);border-color:rgba(224,104,32,.2);color:var(--orange)}
+.tag--g{background:rgba(48,216,144,.08);border-color:rgba(48,216,144,.2);color:var(--green)}
+.tag--t{background:rgba(32,200,176,.08);border-color:rgba(32,200,176,.2);color:var(--teal)}
+.read-btn{display:inline-flex;align-items:center;gap:.35rem;font-family:var(--fm);font-size:.65rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--blue);transition:gap var(--t)}
+.hero-card:hover .read-btn{gap:.55rem;opacity:1}
+
+/* ── FEATURED 3-GRID ── */
+.feat-title{font-family:var(--fm);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt3);margin-bottom:.85rem;padding-bottom:.5rem;border-bottom:1px solid var(--brd)}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-bottom:2rem}
+@media(max-width:640px){.feat-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:400px){.feat-grid{grid-template-columns:1fr}}
+.feat-card{background:var(--card);border:1px solid var(--brd);border-radius:var(--r);padding:1rem;transition:border-color var(--t),transform var(--t);display:flex;flex-direction:column}
+.feat-card:hover{border-color:var(--brd2);transform:translateY(-2px)}
+.feat-card__cat{font-family:var(--fm);font-size:.55rem;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:.35rem}
+.feat-card h3{font-size:.85rem;font-weight:800;color:var(--wh);line-height:1.2;margin-bottom:.35rem;text-transform:uppercase;letter-spacing:-.005em;flex:1}
+.feat-card__desc{font-size:.75rem;color:var(--txt2);line-height:1.55;margin-bottom:.6rem}
+.feat-card__foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.3rem}
+.feat-card__read{font-family:var(--fm);font-size:.6rem;color:var(--blue);font-weight:600;letter-spacing:.04em}
+
+/* ── ARTICLE GRID ── */
+.sec-lbl{font-family:var(--fm);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt3);margin-bottom:.85rem;padding-bottom:.5rem;border-bottom:1px solid var(--brd)}
+.article-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+@media(max-width:560px){.article-grid{grid-template-columns:1fr}}
+.art-card{background:var(--card);border:1px solid var(--brd);border-radius:var(--r);padding:.9rem;display:flex;flex-direction:column;gap:.4rem;transition:border-color var(--t)}
+.art-card:hover{border-color:var(--brd2)}
+.art-card[style*="display:none"]{display:none!important}
+.art-card__cat{font-family:var(--fm);font-size:.54rem;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.art-card h3{font-size:.82rem;font-weight:700;color:var(--wh);line-height:1.2;text-transform:uppercase;letter-spacing:-.005em}
+.art-card__desc{font-size:.74rem;color:var(--txt2);line-height:1.55;flex:1}
+.art-card__tags{display:flex;gap:.3rem;flex-wrap:wrap}
+.art-card__foot{display:flex;align-items:center;justify-content:space-between;margin-top:.3rem}
+.art-card__date{font-family:var(--fm);font-size:.58rem;color:var(--txt3)}
+.art-card__read-link{font-family:var(--fm);font-size:.6rem;color:var(--blue);font-weight:600;letter-spacing:.04em}
+/* NEW badge */
+.new-badge{font-family:var(--fm);font-size:.5rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--orange);color:#fff;padding:.12rem .38rem;border-radius:1px;margin-left:.4rem;vertical-align:middle}
+
+/* ── NO RESULTS ── */
+.no-results{text-align:center;padding:3rem 1rem;color:var(--txt2);font-family:var(--fm);font-size:.82rem;display:none}
+
+/* ── SIDEBAR ── */
+.sidebar{position:sticky;top:110px;display:flex;flex-direction:column;gap:1rem}
+@media(max-width:900px){.sidebar{position:static}}
+.sb{background:var(--card);border:1px solid var(--brd2);border-radius:var(--r);padding:1.1rem}
+.sb__title{font-family:var(--fm);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--txt3);margin-bottom:.75rem;padding-bottom:.5rem;border-bottom:1px solid var(--brd)}
+.sb-item{display:flex;align-items:flex-start;gap:.6rem;padding:.5rem 0;border-bottom:1px solid var(--brd);text-decoration:none;transition:opacity var(--t)}
+.sb-item:last-child{border:none}
+.sb-item:hover{opacity:.75}
+.sb-num{font-family:var(--fm);font-size:1rem;font-weight:700;color:rgba(60,140,220,.2);line-height:1;flex-shrink:0;min-width:22px}
+.sb-item-title{font-size:.76rem;font-weight:600;color:var(--wh);line-height:1.3}
+.sb-item-cat{font-size:.62rem;color:var(--txt3);font-family:var(--fm);margin-top:.1rem}
+.sb-cat-list{list-style:none}
+.sb-cat-list li{display:flex;justify-content:space-between;align-items:center;padding:.38rem 0;border-bottom:1px solid var(--brd)}
+.sb-cat-list li:last-child{border:none}
+.sb-cat-list a{font-size:.78rem;color:var(--txt2);transition:color var(--t)}
+.sb-cat-list a:hover{color:var(--blue);opacity:1}
+.sb-cat-list span{font-family:var(--fm);font-size:.6rem;color:var(--txt3)}
+.cta-box{background:linear-gradient(135deg,var(--card),var(--card2));border:1px solid rgba(60,140,220,.2);border-radius:var(--r);padding:1.1rem;text-align:center}
+.cta-box__title{font-size:.88rem;font-weight:800;text-transform:uppercase;color:var(--wh);margin-bottom:.35rem}
+.cta-box__sub{font-family:var(--fm);font-size:.6rem;color:var(--txt3);margin-bottom:.8rem;text-transform:uppercase}
+.cta-box a{display:block;padding:.62rem;border-radius:var(--r);font-family:var(--fm);font-size:.67rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;transition:opacity var(--t);margin-bottom:.5rem}
+.cta-box a:hover{opacity:.85}
+.cta-box a.main{background:var(--blue);color:#fff}
+.cta-box a.orange{background:var(--orange);color:#fff}
+.cta-box a.wa{background:#25d366;color:#fff}
+.sb-contact{font-family:var(--fm);font-size:.72rem;color:var(--txt2);line-height:1.9}
+.sb-contact a{color:var(--gold)}.sb-contact a:hover{opacity:.72}
+
+/* ── SOCIAL BAR ── */
+.social-bar{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.9rem;background:var(--card);border:1px solid var(--brd);border-radius:var(--r);margin:2rem 0 0}
+.social-lbl{font-family:var(--fm);font-size:.57rem;letter-spacing:.09em;text-transform:uppercase;color:var(--txt3);flex-shrink:0}
+.social-btn{display:inline-flex;align-items:center;gap:.28rem;font-family:var(--fm);font-size:.6rem;letter-spacing:.04em;padding:.3rem .65rem;border:1px solid var(--brd2);color:var(--txt2);background:var(--card2);transition:all var(--t);border-radius:1px;text-decoration:none}
+.social-btn:hover{border-color:var(--blue);color:var(--blue);opacity:1}
+
+/* ── FOOTER ── */
+.footer{background:#020508;border-top:1px solid var(--brd);padding:2.5rem 1rem 5rem}
+@media(min-width:768px){.footer{padding-bottom:2.5rem}}
+.footer__inner{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem;padding-bottom:1.8rem;border-bottom:1px solid var(--brd)}
+@media(max-width:768px){.footer__inner{grid-template-columns:1fr 1fr}}
+.footer__brand{font-size:1rem;font-weight:800;text-transform:uppercase;color:var(--wh);margin-bottom:.5rem}
+.footer__brand span{color:var(--blue)}
+.footer__desc{font-size:.75rem;color:var(--txt3);line-height:1.65;margin-bottom:.8rem}
+.footer__contact{font-family:var(--fm);font-size:.65rem;color:var(--txt3);line-height:1.85}
+.footer__contact a{color:var(--txt2)}.footer__contact a:hover{color:var(--blue);opacity:1}
+.footer__col-title{font-family:var(--fm);font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:.7rem}
+.footer__links{list-style:none}.footer__links li{margin-bottom:.32rem}
+.footer__links a{font-size:.75rem;color:var(--txt3)}.footer__links a:hover{color:var(--txt);opacity:1}
+.footer__bottom{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem;font-family:var(--fm);font-size:.57rem;color:var(--txt3)}
+</style>
+<style>
+/* ══ PF LEADGEN (Zoho Campaigns) ══ */
+.pf-capture{border-top:1px solid var(--brd2,rgba(60,140,220,.18));background:linear-gradient(180deg,var(--bg2,#081420),var(--bg1,#06101a));padding:2.6rem 1.2rem}
+.pf-capture__inner{max-width:820px;margin:0 auto}
+.pf-capture__eyebrow{font-family:var(--fm,'Fira Code',monospace);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-l,#60b0ff);margin-bottom:.5rem}
+.pf-capture__h{font-family:var(--fd,'Exo 2',sans-serif);font-weight:700;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.15;color:var(--wh,#d0e8ff);margin:0 0 .6rem}
+.pf-capture__sub{font-size:.95rem;line-height:1.55;color:var(--txt,#88aac8);margin:0 0 1.1rem}
+.pf-frame{height:560px;border:1px solid var(--brd2,rgba(60,140,220,.18));background:#fff}
+.pf-frame iframe{width:100%;height:100%;border:0;display:block}
+.pf-capture__micro{font-size:.72rem;color:var(--txt2,#486080);margin:.7rem 0 0;line-height:1.5}
+.pf-capture__micro a{color:var(--blue-l,#60b0ff)}
+.pf-capture--inline{border:1px solid var(--brd2,rgba(60,140,220,.18));margin:2rem auto;max-width:820px;padding:2rem 1.6rem;background:linear-gradient(180deg,rgba(60,140,220,.06),rgba(60,140,220,.02))}
+.pf-bar{position:fixed;left:0;right:0;bottom:0;z-index:400;background:rgba(4,8,14,.97);border-top:1px solid var(--blue,#3c8cdc);transform:translateY(110%);transition:transform .35s ease;box-shadow:0 -6px 24px rgba(0,0,0,.45)}
+.pf-bar--show{transform:none}
+.pf-bar__inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:.9rem;padding:.55rem 1rem}
+.pf-bar__text{flex:1;font-size:.85rem;color:var(--wh,#d0e8ff);margin:0;line-height:1.35;font-family:var(--fd,'Exo 2',sans-serif)}
+.pf-bar__micro{display:block;font-size:.66rem;color:var(--txt2,#486080)}
+.pf-bar__btn{flex-shrink:0;background:var(--blue,#3c8cdc);color:#fff;font-family:var(--fm,'Fira Code',monospace);font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:.6rem 1rem;border-radius:2px}
+.pf-bar__close{flex-shrink:0;background:none;border:0;color:var(--txt2,#486080);font-size:1.25rem;line-height:1;cursor:pointer;padding:.25rem .4rem}
+@media (max-width:640px){.pf-bar__micro{display:none}.pf-frame{height:600px}}
+</style>
+<script> (function(ss,ex){ window.ldfdr=window.ldfdr||function(){(ldfdr._q=ldfdr._q||[]).push([].slice.call(arguments));}; (function(d,s){ fs=d.getElementsByTagName(s)[0]; function ce(src){ var cs=d.createElement(s); cs.src=src; cs.async=1; fs.parentNode.insertBefore(cs,fs); }; ce('https://sc.lfeeder.com/lftracker_v1_'+ss+(ex?'_'+ex:'')+'.js'); })(document,'script'); })('kn9Eq4RGVkbaRlvP'); </script>
+</head>
+<body>
+
+
+
+<!-- ANNOUNCE -->
+<div class="announce">
+  🔬 <strong>PROMETHEANFOAM TECHNICAL BLOG</strong> · 30+ ENGINEERING GUIDES · PEER-REVIEWED DATA ·
+   · <a href="mailto:sales@prometheanfoam.com">sales@prometheanfoam.com</a>
+</div>
+
+<!-- NAV — matches homepage exactly -->
+<nav class="nav" role="navigation">
+  <div class="nav__inner">
+    <a href="https://prometheanfoam.com/" class="nav__logo">Promethean<span>Foam</span></a>
+    <ul class="nav__links">
+      <li><a href="https://prometheanfoam.com/products/">Products</a></li>
+      <li><a href="https://prometheanfoam.com/resources/blog/" class="active">Resources</a></li>
+      <li><a href="https://prometheanfoam.com/solutions/custom-manufacturing/">Custom</a></li>
+      <li><a href="https://prometheanfoam.com/about/">About</a></li>
+      
+    </ul>
+    <div class="nav__cta-wrap">
+      
+      <a href="https://prometheanfoam.com/samples/" class="nbtn nbtn--orange">$79 Sample Kit</a>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="bc container">
+  <a href="https://prometheanfoam.com/">Home</a><span>›</span>
+  <a href="https://prometheanfoam.com/resources/">Resources</a><span>›</span>
+  <span style="color:var(--blue)">Blog</span>
+</div>
+
+<main id="main-content">
+
+<!-- BLOG HERO -->
+<header class="blog-hero">
+  <div class="blog-hero__inner">
+    <div class="blog-hero__top">
+      <div>
+        <div class="hero-kicker">PrometheanFoam · Technical Blog · 30+ Guides</div>
+        <h1>Metal Foam Engineering<br><em>Guides &amp; Field Data</em></h1>
+        <p class="blog-hero__sub">Peer-reviewed guides on HVAC filtration, commercial kitchens, PM2.5 air quality, aluminum casting, fog harvesting, industrial air treatment, and global market applications. ISO 9001:2015 certified manufacturer.</p>
+      </div>
+      <div class="search-box" role="search">
+        <input type="search" id="searchInput" placeholder="Search: HEPA, cooling tower, India…" aria-label="Search articles" oninput="filterArticles()"/>
+        <button type="button">Search</button>
+      </div>
+    </div>
+    <div class="trust">
+      <div class="trust__inner">
+        <div class="ti">30+ Technical Articles</div>
+        <div class="ti">Peer-Reviewed Citations</div>
+        <div class="ti">ISO 9001:2015 Certified</div>
+        <div class="ti">ASTM E2187 Tested</div>
+        <div class="ti">NFPA 96 Compliant</div>
+        <div class="ti">ASHRAE 52.2 Compliant</div>
+        <div class="ti">Field-Validated Data</div>
+        <div class="ti">Global Case Studies</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- CATEGORY FILTER BAR -->
+<div class="cat-bar" role="navigation" aria-label="Category filter">
+  <div class="cat-bar__inner">
+    <button class="cat-btn active" onclick="setCategory('all',this)">All Articles <span class="cat-count" id="cnt-all">30</span></button>
+    <button class="cat-btn" onclick="setCategory('filtration',this)">Filtration &amp; HVAC <span class="cat-count" id="cnt-filtration">10</span></button>
+    <button class="cat-btn" onclick="setCategory('kitchen',this)">Commercial Kitchen <span class="cat-count" id="cnt-kitchen">4</span></button>
+    <button class="cat-btn" onclick="setCategory('water',this)">Water Harvesting <span class="cat-count" id="cnt-water">3</span></button>
+    <button class="cat-btn" onclick="setCategory('industrial',this)">Industrial &amp; Casting <span class="cat-count" id="cnt-industrial">5</span></button>
+    <button class="cat-btn" onclick="setCategory('materials',this)">Materials &amp; Specs <span class="cat-count" id="cnt-materials">4</span></button>
+    <button class="cat-btn" onclick="setCategory('global',this)">Global Markets <span class="cat-count" id="cnt-global">3</span></button>
+    <button class="cat-btn" onclick="setCategory('defense',this)">Defense &amp; EMI <span class="cat-count" id="cnt-defense">3</span></button>
+  </div>
+</div>
+
+<div class="blog-layout container">
+
+<!-- MAIN CONTENT -->
+<div>
+
+  <!-- FEATURED HERO: HEPA Alternative (high SEO value) -->
+  <a href="https://prometheanfoam.com/resources/blog/metal-foam-filters-replace-hepa/" class="hero-card" style="display:flex;text-decoration:none">
+    <div class="hero-card__vis">
+      <div class="hero-card__big">HEPA</div>
+    </div>
+    <div class="hero-card__body">
+      <div class="hero-card__cat">HVAC Filtration · Peer-Reviewed</div>
+      <h2>Metal Foam vs HEPA:<br>40% Energy Savings,<br>Reusable, 600°C Rated</h2>
+      <div class="hero-card__tags">
+        <span class="tag">HEPA Alternative</span>
+        <span class="tag tag--o">40% Energy Savings</span>
+        <span class="tag tag--g">Reusable</span>
+        <span class="tag">ASHRAE 52.2</span>
+      </div>
+      <p class="hero-card__desc">Open-cell iron-nickel metal foam vs 1930s HEPA: lower pressure drop, 600°C temperature resistance, fully washable, zero landfill. Field data from data centers, automotive, university labs. 5 peer-reviewed citations.</p>
+      <div class="hero-card__meta">
+        <span class="meta-date">Dec 2024 · Updated Mar 2026</span>
+        <span class="meta-read">⏱ 10 min</span>
+      </div>
+      <div style="margin-top:.9rem"><span class="read-btn">Read Full Analysis →</span></div>
+    </div>
+  </a>
+
+  <!-- FEATURED 3-GRID: Top engagement articles from GA data -->
+  <div class="feat-title">🔥 Top Articles by Reader Engagement</div>
+  <div class="feat-grid">
+    <a href="https://prometheanfoam.com/resources/blog/baffle-filters-vs-metal-foam-engineering-analysis/" class="feat-card" style="text-decoration:none">
+      <div class="feat-card__cat">Commercial Kitchen</div>
+      <h3>Baffle Filters vs Metal Foam: Grease Capture &amp; Fire Safety Analysis</h3>
+      <p class="feat-card__desc">95% vs 70% grease capture. ASTM E2187. 85% fire risk reduction. 3 case studies. $1,200 annual savings. NFPA 96 compliant.</p>
+      <div class="hero-card__tags"><span class="tag">NFPA 96</span><span class="tag tag--o">95% Capture</span></div>
+      <div class="feat-card__foot"><span class="meta-date">Feb 2026</span><span class="feat-card__read">4:47 avg read →</span></div>
+    </a>
+    <a href="https://prometheanfoam.com/resources/blog/metal-foam-hvac-game-changer/" class="feat-card" style="text-decoration:none">
+      <div class="feat-card__cat">HVAC Filtration</div>
+      <h3>Metal Foam Is Rewriting the Rules of HVAC Filtration</h3>
+      <p class="feat-card__desc">95%+ particle capture at 1–3μm, moisture-to-liquid conversion, permanent washable — 10+ year lifecycle. Delhi AQI 300+ field data.</p>
+      <div class="hero-card__tags"><span class="tag">PM2.5</span><span class="tag tag--g">10+ yr lifespan</span></div>
+      <div class="feat-card__foot"><span class="meta-date">Feb 2026</span><span class="feat-card__read">4:59 avg read →</span></div>
+    </a>
+    <a href="https://prometheanfoam.com/products/commercial-kitchen-air-purification-net/" class="feat-card" style="text-decoration:none">
+      <div class="feat-card__cat">Kitchen Product</div>
+      <h3>Commercial Kitchen Hood Filter — 1650°F Rated, 5-Min Clean</h3>
+      <p class="feat-card__desc">The site's highest-engagement page: 9:44 avg time. NFPA 96 · 95%+ grease · 3–5 yr life · From $179. Free US shipping.</p>
+      <div class="hero-card__tags"><span class="tag tag--o">From $179</span><span class="tag">Best Seller</span></div>
+      <div class="feat-card__foot"><span class="meta-date">9:44 avg read</span><span class="feat-card__read">View Product →</span></div>
+    </a>
+  </div>
+
+  <!-- ALL ARTICLES GRID — filterable -->
+  <div class="sec-lbl" id="articles-label">All Articles <span style="color:var(--txt3);font-weight:400" id="filter-count"></span></div>
+  <div class="no-results" id="noResults">No articles match your search. Try a different keyword or category.</div>
+  <div class="article-grid" id="articleGrid">
+
+    <!-- FILTRATION & HVAC -->
+    <a href="https://prometheanfoam.com/resources/blog/metal-foam-pm25-filtration-arizona-desert-dust/" class="art-card" data-cat="filtration" data-keywords="arizona desert pm2.5 hvac filter dust haboob phoenix tucson" style="text-decoration:none">
+      <div class="art-card__cat">Filtration · GEO · Arizona</div>
+      <h3>Arizona Desert Dust vs Metal Foam: 92.4% PM2.5 Capture <span class="new-badge">New</span></h3>
+      <p class="art-card__desc">Phoenix winter inversions, haboob dust storms, evaporative cooler compatibility. 300+ AZ installs. 4 peer-reviewed citations. $2,500 10-yr savings.</p>
+      <div class="art-card__tags"><span class="tag">Arizona</span><span class="tag tag--o">PM2.5</span><span class="tag">Haboob</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2026</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/metal-foam-filters-replace-hepa/" class="art-card" data-cat="filtration" data-keywords="hepa alternative hvac filter energy savings reusable pressure drop" style="text-decoration:none">
+      <div class="art-card__cat">Filtration · HVAC · Technical</div>
+      <h3>Metal Foam vs HEPA Filters: 40% Energy Savings, 600°C Rated <span class="new-badge">New</span></h3>
+      <p class="art-card__desc">Iron-nickel foam vs HEPA: lower pressure drop, reusable, fully recyclable. Data centers, automotive, labs. ASHRAE 52.2. 5 peer-reviewed citations.</p>
+      <div class="art-card__tags"><span class="tag">HEPA</span><span class="tag tag--g">Reusable</span><span class="tag">ASHRAE</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Dec 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/metal-foam-hvac-game-changer/" class="art-card" data-cat="filtration" data-keywords="hvac game changer pm2.5 moisture humidity delhi permanent filter" style="text-decoration:none">
+      <div class="art-card__cat">Filtration · HVAC</div>
+      <h3>How Metal Foam Is Rewriting the Rules of HVAC Filtration</h3>
+      <p class="art-card__desc">95%+ efficiency at 1μm. Converts moisture to liquid. Eliminates grease buildup. Permanent washable for 10+ years. Delhi AQI 300+ validated.</p>
+      <div class="art-card__tags"><span class="tag">PM2.5</span><span class="tag tag--g">10+ yr</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Feb 2026</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/blog-stainless-steel-filters/" class="art-card" data-cat="filtration" data-keywords="stainless steel filter comparison hvac industrial" style="text-decoration:none">
+      <div class="art-card__cat">Filtration · Comparison</div>
+      <h3>Stainless Steel Foam Filters vs Conventional: Full Engineering Comparison</h3>
+      <p class="art-card__desc">Side-by-side data: pressure drop, temperature resistance, lifecycle cost, and sustainability across industrial and HVAC applications.</p>
+      <div class="art-card__tags"><span class="tag">Stainless Steel</span><span class="tag">Comparison</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/iron-foam-industrial-filtration-guide" class="art-card" data-cat="filtration industrial" data-keywords="iron foam industrial filtration molten metal high temperature chemical" style="text-decoration:none">
+      <div class="art-card__cat">Industrial · Filtration</div>
+      <h3>Iron Foam Applications: Complete Industrial Filtration Guide</h3>
+      <p class="art-card__desc">Molten metal filtration, high-temperature gas purification, chemical processing, wastewater treatment. Comprehensive iron foam application guide.</p>
+      <div class="art-card__tags"><span class="tag tag--o">Industrial</span><span class="tag">Iron Foam</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Dec 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/how-to-clean-metal-foam-filters" class="art-card" data-cat="filtration" data-keywords="clean metal foam filter washing maintenance how to guide" style="text-decoration:none">
+      <div class="art-card__cat">How-To · Maintenance</div>
+      <h3>How to Clean Metal Foam Filters: Step-by-Step Guide</h3>
+      <p class="art-card__desc">Back-pressure wash, compressed air, thermal cleaning. Restore 100% filtration efficiency in 15 minutes. All application types covered.</p>
+      <div class="art-card__tags"><span class="tag">How-To</span><span class="tag tag--g">Maintenance</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/science-behind-foam-metal-filtration/" class="art-card" data-cat="filtration materials" data-keywords="foam metal filtration science efficiency mechanism stainless steel" style="text-decoration:none">
+      <div class="art-card__cat">Technical · Science</div>
+      <h3>The Science Behind Foam Metal Filtration: How 93%+ Efficiency Is Achieved</h3>
+      <p class="art-card__desc">Inertial impaction, interception, diffusion, and surface adhesion in 3D metal networks. 1400°C rated stainless steel foam mechanics explained.</p>
+      <div class="art-card__tags"><span class="tag">Technical</span><span class="tag">1400°C</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Jan 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <!-- COMMERCIAL KITCHEN -->
+    <a href="https://prometheanfoam.com/resources/blog/baffle-filters-vs-metal-foam-engineering-analysis/" class="art-card" data-cat="kitchen filtration" data-keywords="baffle filter kitchen hood grease capture NFPA 96 fire safety commercial" style="text-decoration:none">
+      <div class="art-card__cat">Kitchen · Fire Safety · NFPA 96</div>
+      <h3>Baffle Filters vs Metal Foam: 95% vs 70% Grease Capture Analysis</h3>
+      <p class="art-card__desc">ASTM E2187 data. 85% fire risk reduction. 3 case studies. ROI calculator. $1,200 annual savings per kitchen. NFPA 96 compliance guide.</p>
+      <div class="art-card__tags"><span class="tag">NFPA 96</span><span class="tag tag--o">95% Grease</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Feb 2026</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/metal-foam-installation-guide-kitchen-hoods" class="art-card" data-cat="kitchen" data-keywords="kitchen hood installation metal foam filter guide commercial restaurant" style="text-decoration:none">
+      <div class="art-card__cat">Kitchen · Installation Guide</div>
+      <h3>Metal Foam Installation Guide for Kitchen Hoods</h3>
+      <p class="art-card__desc">Step-by-step installation for stainless steel framed metal foam filters in commercial kitchen hoods. Replace baffle filters safely and correctly.</p>
+      <div class="art-card__tags"><span class="tag">How-To</span><span class="tag">Kitchen</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Dec 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/commercial-kitchen-fire-safety-metal-foam-filters" class="art-card" data-cat="kitchen" data-keywords="commercial kitchen fire safety filter NFPA compliance restaurant" style="text-decoration:none">
+      <div class="art-card__cat">Kitchen · Fire Safety</div>
+      <h3>Commercial Kitchen Fire Safety: Metal Foam Filter Compliance Guide</h3>
+      <p class="art-card__desc">NFPA 96 compliance for commercial kitchens. How metal foam reduces grease fires versus traditional baffle and mesh filters.</p>
+      <div class="art-card__tags"><span class="tag">Fire Safety</span><span class="tag">NFPA 96</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/nfpa-compliance-updates/" class="art-card" data-cat="kitchen" data-keywords="NFPA compliance updates kitchen hood manufacturer fire code" style="text-decoration:none">
+      <div class="art-card__cat">Compliance · NFPA 96</div>
+      <h3>NFPA Compliance Updates: What Kitchen Hood Manufacturers Need to Know</h3>
+      <p class="art-card__desc">Latest NFPA 96 updates and how stainless steel foam metal filters help kitchen hood manufacturers meet stringent fire safety requirements.</p>
+      <div class="art-card__tags"><span class="tag">NFPA 96</span><span class="tag">Compliance</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Feb 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <!-- WATER HARVESTING -->
+    <a href="https://prometheanfoam.com/resources/blog/foam-metal-cooling-tower-water-harvesting/" class="art-card" data-cat="water filtration" data-keywords="cooling tower fog harvesting water recovery power plant PM2.5" style="text-decoration:none">
+      <div class="art-card__cat">Water Harvesting · Power Plants <span class="new-badge">New</span></div>
+      <h3>Foam Metal Fog Harvesting on Power Plant Cooling Towers: 500–2,000 gal/day</h3>
+      <p class="art-card__desc">Field-tested at Arizona and California power plants. 15–30% freshwater savings. 18–24% PM2.5 reduction. 2–4 year ROI. 6 peer-reviewed citations.</p>
+      <div class="art-card__tags"><span class="tag tag--t">Water Recovery</span><span class="tag">Power Plants</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Mar 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/nickel-iron-foam-desert-fog-harvesting-saudi-uae-technical/" class="art-card" data-cat="water global" data-keywords="Saudi Arabia UAE Kuwait fog harvesting desert water desalination nickel iron" style="text-decoration:none">
+      <div class="art-card__cat">Water · Saudi Arabia · UAE · Kuwait <span class="new-badge">New</span></div>
+      <h3>Nickel-Iron Foam Desert Fog Harvesting: Water Security for Saudi Arabia &amp; UAE</h3>
+      <p class="art-card__desc">83% feasibility. 18–32 L/m²/day. $1.05/m³ vs $4.20/m³ desalination. Solar-powered. Vision 2030 aligned. 5 peer-reviewed citations.</p>
+      <div class="art-card__tags"><span class="tag tag--t">Saudi Arabia</span><span class="tag">UAE</span><span class="tag">Desalination</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Apr 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/fog-collector-cooling-towers/" class="art-card" data-cat="water industrial" data-keywords="fog collector industrial cooling tower water recovery ROI calculator" style="text-decoration:none">
+      <div class="art-card__cat">Water · Industrial</div>
+      <h3>Fog Collector for Industrial Cooling Towers: ROI Calculator &amp; Field Data</h3>
+      <p class="art-card__desc">Zero-competition keyword guide: fog collection efficiency, 500MW plant data, interactive ROI calculator, MIT research 2-year payback validation.</p>
+      <div class="art-card__tags"><span class="tag tag--t">Fog Collection</span><span class="tag">ROI</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <!-- INDUSTRIAL & CASTING -->
+    <a href="https://prometheanfoam.com/industries/aluminum-foundry/" class="art-card" data-cat="industrial" data-keywords="aluminum casting filter bifilm oxide inclusion foundry automotive aerospace EV" style="text-decoration:none">
+      <div class="art-card__cat">Industrial · Aluminum Foundry <span class="new-badge">New</span></div>
+      <h3>Nickel-Iron Foam Casting Filters: 85% Inclusion Reduction, 50–100 Cycles</h3>
+      <p class="art-card__desc">Peer-reviewed bifilm oxide science. 10/15/20 PPI guide. Automotive, aerospace, EV battery housing case studies. 4 academic citations. IATF 16949 PPAP.</p>
+      <div class="art-card__tags"><span class="tag tag--o">85% Reduction</span><span class="tag">50–100 Cycles</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2026</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/aluminum-casting-metal-foam-defect-reduction" class="art-card" data-cat="industrial" data-keywords="aluminum casting defect reduction metal foam filter foundry scrap rate" style="text-decoration:none">
+      <div class="art-card__cat">Industrial · Foundry</div>
+      <h3>Aluminum Casting: How Metal Foam Reduces Defects by 70%</h3>
+      <p class="art-card__desc">Complete technical guide to aluminum casting defect reduction using metal foam filtration. 70% defect reduction, stainless steel and iron foam filter selection.</p>
+      <div class="art-card__tags"><span class="tag">Casting</span><span class="tag tag--g">70% Reduction</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Dec 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/technical-resources/reducing-aluminum-casting-defects/" class="art-card" data-cat="industrial" data-keywords="aluminum casting defects technical resource guide porosity inclusions scrap" style="text-decoration:none">
+      <div class="art-card__cat">Technical Resource · Foundry</div>
+      <h3>Reducing Aluminum Casting Defects: Engineering Technical Guide</h3>
+      <p class="art-card__desc">Complete engineering guide to porosity, shrinkage, inclusion defects and how metal foam filtration addresses root causes in automotive and aerospace casting.</p>
+      <div class="art-card__tags"><span class="tag">Engineering</span><span class="tag">Casting</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/vibration-control-solutions-for-advanced-semiconductor-fabs/" class="art-card" data-cat="industrial" data-keywords="vibration control semiconductor fab copper foam damping EUV lithography" style="text-decoration:none">
+      <div class="art-card__cat">Industrial · Semiconductor</div>
+      <h3>Vibration Control Solutions for Advanced Semiconductor Fabs</h3>
+      <p class="art-card__desc">Copper foam and metal foam vibration damping for EUV lithography, CMP, and precision semiconductor equipment. Sub-nanometer stability requirements.</p>
+      <div class="art-card__tags"><span class="tag">Semiconductor</span><span class="tag tag--t">Vibration</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/foam-metals-improve-vacuum-pump-efficiency-semiconductor-tools/" class="art-card" data-cat="industrial" data-keywords="vacuum pump efficiency semiconductor foam metal filtration" style="text-decoration:none">
+      <div class="art-card__cat">Industrial · Semiconductor</div>
+      <h3>Foam Metals Improve Vacuum Pump Efficiency in Semiconductor Tools</h3>
+      <p class="art-card__desc">How custom foam metal components enhance vacuum pump performance and reliability in advanced semiconductor manufacturing equipment.</p>
+      <div class="art-card__tags"><span class="tag">Semiconductor</span><span class="tag">Vacuum Pump</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Mar 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <!-- MATERIALS & SPECS -->
+    <a href="https://prometheanfoam.com/resources/blog/nickel-foam-vs-copper-foam-comparison" class="art-card" data-cat="materials" data-keywords="nickel foam copper foam comparison battery EMI thermal conductivity corrosion" style="text-decoration:none">
+      <div class="art-card__cat">Materials · Comparison</div>
+      <h3>Nickel Foam vs Copper Foam: Complete Comparison Guide</h3>
+      <p class="art-card__desc">Conductivity, corrosion resistance, cost, and applications for batteries, thermal management, and EMI shielding. Expert material selection guide.</p>
+      <div class="art-card__tags"><span class="tag">Nickel Foam</span><span class="tag">Copper Foam</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Dec 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/technical-resources/material-specifications/" class="art-card" data-cat="materials" data-keywords="material specifications nickel copper stainless aluminum foam ASTM PDF download" style="text-decoration:none">
+      <div class="art-card__cat">Technical Resource · Specifications</div>
+      <h3>Material Specifications Database: Nickel · Copper · SS · Alloy — Free PDF</h3>
+      <p class="art-card__desc">Complete ASTM-tested data: porosity, density, tensile strength, thermal conductivity, corrosion resistance for all foam metals. Download free PDF.</p>
+      <div class="art-card__tags"><span class="tag">ASTM</span><span class="tag tag--g">Free PDF</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2024</span><span class="art-card__read-link">View →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/data-center-cooling-copper-foam-heat-pipes" class="art-card" data-cat="materials industrial" data-keywords="data center cooling copper foam heat pipe thermal management energy savings" style="text-decoration:none">
+      <div class="art-card__cat">Materials · Data Center · Thermal</div>
+      <h3>Data Center Cooling: Copper Foam Heat Pipe Solutions</h3>
+      <p class="art-card__desc">40% energy savings and 3× heat transfer efficiency vs traditional cooling. Copper foam heat pipe technology for hyperscale data centers.</p>
+      <div class="art-card__tags"><span class="tag">Copper Foam</span><span class="tag tag--t">Thermal</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Dec 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/iso-9001-vs-iatf-16949-certification-guide" class="art-card" data-cat="materials" data-keywords="ISO 9001 IATF 16949 certification guide automotive battery quality" style="text-decoration:none">
+      <div class="art-card__cat">Certification · Quality</div>
+      <h3>ISO 9001 vs IATF 16949: Complete Quality Certification Guide (18,000+ Words)</h3>
+      <p class="art-card__desc">Comprehensive comparison for foam metal manufacturing, battery production, and automotive suppliers. Cost breakdowns, implementation timelines, ROI analysis.</p>
+      <div class="art-card__tags"><span class="tag">ISO 9001</span><span class="tag">IATF 16949</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Mar 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <!-- GLOBAL MARKETS -->
+    <a href="https://prometheanfoam.com/resources/blog/nickel-iron-foam-metal-india-market-growth/" class="art-card" data-cat="global filtration" data-keywords="India PM2.5 air filter nickel iron foam mining data center nuclear Delhi" style="text-decoration:none">
+      <div class="art-card__cat">Global · India · PM2.5 <span class="new-badge">New</span></div>
+      <h3>Nickel-Iron Foam PM2.5 Filters in India: Mines, Data Centers, Nuclear</h3>
+      <p class="art-card__desc">India's fastest-growing PM2.5 filtration market 2025–2030. Permanent washable filters for underground mines, hyperscale data centers, nuclear facilities. Zero consumable replacements.</p>
+      <div class="art-card__tags"><span class="tag tag--o">India</span><span class="tag">PM2.5</span><span class="tag">Nuclear</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/nickel-iron-foam-desert-fog-harvesting-saudi-uae-technical/" class="art-card" data-cat="global water" data-keywords="Saudi Arabia UAE Kuwait fog harvesting nickel iron foam desalination water" style="text-decoration:none">
+      <div class="art-card__cat">Global · Saudi Arabia · UAE <span class="new-badge">New</span></div>
+      <h3>Desert Fog Harvesting: $1.05/m³ vs $4.20/m³ Desalination for GCC</h3>
+      <p class="art-card__desc">83% feasibility score. 18–32 L/m²/day water yield. Solar-powered Ni-Fe foam. Vision 2030 / UAE Water Security Strategy aligned. SIDF funding eligible.</p>
+      <div class="art-card__tags"><span class="tag tag--o">Saudi Arabia</span><span class="tag">UAE</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Apr 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/nickel-iron-foam-metal-india-market-growth/" class="art-card" data-cat="global" data-keywords="nickel iron foam India market growth battery EV solar" style="text-decoration:none">
+      <div class="art-card__cat">Global · Market Analysis</div>
+      <h3>Nickel-Iron Foam India Market Growth: Battery, EV &amp; Solar Applications</h3>
+      <p class="art-card__desc">India's EV and battery manufacturing boom driving demand for Ni-Fe foam. Market size, growth projections, and key application sectors through 2030.</p>
+      <div class="art-card__tags"><span class="tag">India</span><span class="tag tag--g">EV Battery</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <!-- DEFENSE & EMI -->
+    <a href="https://prometheanfoam.com/resources/blog/foam-metal-helmet-microwave-energy-weapon-protection/" class="art-card" data-cat="defense" data-keywords="metal foam helmet microwave energy weapon protection EMI shielding defense" style="text-decoration:none">
+      <div class="art-card__cat">Defense · EMI Shielding</div>
+      <h3>Foam Metal Helmet: Microwave Energy Weapon Protection</h3>
+      <p class="art-card__desc">How open-cell metal foam provides protection against directed energy and microwave weapons. Military EMI shielding applications and performance data.</p>
+      <div class="art-card__tags"><span class="tag">Defense</span><span class="tag">EMI</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/naval-emi-shielding-signal-lamps-2025" class="art-card" data-cat="defense" data-keywords="naval EMI shielding signal lamps 2025 specifications foam metal" style="text-decoration:none">
+      <div class="art-card__cat">Defense · Naval · EMI</div>
+      <h3>Naval EMI Shielding for Signal Lamps: 2025 Specifications &amp; Solutions</h3>
+      <p class="art-card__desc">EMI shielding requirements for naval signal lamps. How PrometheanFoam's foam metal solutions meet 2025 naval specifications and MIL-STD standards.</p>
+      <div class="art-card__tags"><span class="tag">Naval</span><span class="tag">MIL-STD</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Dec 2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/when-the-lights-came-on-naval-em-defense" class="art-card" data-cat="defense" data-keywords="naval EM defense electronic warfare spectrum denial porous metal" style="text-decoration:none">
+      <div class="art-card__cat">Defense · Electronic Warfare</div>
+      <h3>When the Lights Came On: A Wake-Up Call for Naval EM Defense</h3>
+      <p class="art-card__desc">Analysis of naval electronic warfare incidents. How advanced porous metal shielding maintains functionality during spectrum denial operations.</p>
+      <div class="art-card__tags"><span class="tag">Naval</span><span class="tag">EW</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Jan 2025</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <!-- MORE ARTICLES -->
+    <a href="https://prometheanfoam.com/resources/blog/nickel-foam-hydrogen-electrolyzer-electrodes/" class="art-card" data-cat="materials" data-keywords="nickel foam electrolyzer hydrogen green hydrogen alkaline water electrolysis electrode" style="text-decoration:none">
+      <div class="art-card__cat">Energy &amp; Hydrogen · Materials</div>
+      <h3>Why Green Hydrogen Electrolyzers Use Nickel Foam Electrodes</h3>
+      <p class="art-card__desc">Alkaline electrolyzers rely on nickel foam as the gas diffusion layer and electrode substrate. The materials science behind the choice, and why electrolyzers are now the fastest-growing application for nickel foam.</p>
+      <div class="art-card__tags"><span class="tag">Green Hydrogen</span><span class="tag">Nickel Foam</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Sep 2026</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/metal-foam-manufacturer/" class="art-card" data-cat="materials" data-keywords="metal foam manufacturer factory ISO certified nickel copper iron" style="text-decoration:none">
+      <div class="art-card__cat">Manufacturing · About Us</div>
+      <h3>Who Manufactures Metal Foam? Meet PrometheanFoam</h3>
+      <p class="art-card__desc">Real factory photos: 180 pieces of nickel, copper, and iron foam ready for shipment. ISO 9001 certified. 15+ years, 500+ customers worldwide.</p>
+      <div class="art-card__tags"><span class="tag">Factory Direct</span><span class="tag">ISO 9001</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Jan 2026</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/why-nvidia-ai-servers-use-metal-foam-for-dust-filtration/" class="art-card" data-cat="industrial" data-keywords="NVIDIA AI server dust filtration metal foam DGX Blackwell data center" style="text-decoration:none">
+      <div class="art-card__cat">Industrial · AI Hardware</div>
+      <h3>Why NVIDIA AI Servers Use Metal Foam for Dust Filtration</h3>
+      <p class="art-card__desc">From DGX-1 to Blackwell architecture: engineering analysis of 30 PPI metal foam in NVIDIA AI server dust filtration systems.</p>
+      <div class="art-card__tags"><span class="tag">NVIDIA</span><span class="tag">AI Hardware</span></div>
+      <div class="art-card__foot"><span class="art-card__date">Feb 2026</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+    <a href="https://prometheanfoam.com/resources/blog/thermal-management-challenges-in-euv-lithography-equipment/" class="art-card" data-cat="industrial" data-keywords="EUV lithography thermal management copper foam heat semiconductor" style="text-decoration:none">
+      <div class="art-card__cat">Industrial · Semiconductor</div>
+      <h3>Thermal Management Challenges in EUV Lithography Equipment</h3>
+      <p class="art-card__desc">Copper foam heat pipes and metal foam thermal interfaces for extreme-precision EUV lithography optics cooling requirements.</p>
+      <div class="art-card__tags"><span class="tag">EUV</span><span class="tag tag--t">Thermal</span></div>
+      <div class="art-card__foot"><span class="art-card__date">2024</span><span class="art-card__read-link">Read →</span></div>
+    </a>
+
+  </div><!-- /article-grid -->
+
+  <!-- SOCIAL SHARE -->
+  <div class="social-bar">
+    <span class="social-lbl">Share:</span>
+    <a href="https://twitter.com/intent/tweet?text=Best+metal+foam+engineering+blog%3A+HVAC+filtration%2C+fog+harvesting%2C+casting+filters%2C+PM2.5+%7C+30%2B+peer-reviewed+guides+%7C+%40PrometheanFoam&url=https://prometheanfoam.com/resources/blog/" class="social-btn" target="_blank" rel="noopener">X/Twitter</a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://prometheanfoam.com/resources/blog/" class="social-btn" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.reddit.com/submit?url=https://prometheanfoam.com/resources/blog/&title=Metal+foam+engineering+blog+%E2%80%94+HVAC%2C+fog+harvesting%2C+casting+filters%2C+PM2.5+guides" class="social-btn" target="_blank" rel="noopener">Reddit r/engineering</a>
+    <a href="https://www.reddit.com/submit?url=https://prometheanfoam.com/resources/blog/&title=Best+industrial+metal+foam+technical+guides+%E2%80%94+HVAC%2C+HEPA+alternative%2C+water+harvesting" class="social-btn" target="_blank" rel="noopener">Reddit r/HVAC</a>
+    
+    <a href="mailto:?subject=PrometheanFoam+Technical+Blog&body=https%3A%2F%2Fprometheanfoam.com%2Fresources%2Fblog%2F" class="social-btn">✉ Email</a>
+  </div>
+
+</div><!-- /main -->
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+  <div class="sb">
+    <div class="sb__title">Most-Read Articles</div>
+    <a href="https://prometheanfoam.com/resources/blog/baffle-filters-vs-metal-foam-engineering-analysis/" class="sb-item"><div class="sb-num">1</div><div><div class="sb-item-title">Baffle Filters vs Metal Foam</div><span class="sb-item-cat">4:47 avg read · Kitchen</span></div></a>
+    <a href="https://prometheanfoam.com/resources/blog/metal-foam-hvac-game-changer/" class="sb-item"><div class="sb-num">2</div><div><div class="sb-item-title">Metal Foam HVAC Game Changer</div><span class="sb-item-cat">4:59 avg read · HVAC</span></div></a>
+    <a href="https://prometheanfoam.com/resources/blog/metal-foam-filters-replace-hepa/" class="sb-item"><div class="sb-num">3</div><div><div class="sb-item-title">Metal Foam vs HEPA: 40% Energy Savings</div><span class="sb-item-cat">Filtration · New</span></div></a>
+    <a href="https://prometheanfoam.com/resources/blog/foam-metal-cooling-tower-water-harvesting/" class="sb-item"><div class="sb-num">4</div><div><div class="sb-item-title">Cooling Tower Fog Harvesting</div><span class="sb-item-cat">500–2,000 gal/day · Water</span></div></a>
+    <a href="https://prometheanfoam.com/resources/blog/nickel-iron-foam-metal-india-market-growth/" class="sb-item"><div class="sb-num">5</div><div><div class="sb-item-title">PM2.5 Filters India</div><span class="sb-item-cat">Global · New</span></div></a>
+  </div>
+
+  <div class="sb">
+    <div class="sb__title">Browse by Category</div>
+    <ul class="sb-cat-list">
+      <li><a href="#" onclick="setCategory('filtration',null);return false">Filtration &amp; HVAC</a><span>10</span></li>
+      <li><a href="#" onclick="setCategory('kitchen',null);return false">Commercial Kitchen</a><span>4</span></li>
+      <li><a href="#" onclick="setCategory('water',null);return false">Water Harvesting</a><span>3</span></li>
+      <li><a href="#" onclick="setCategory('industrial',null);return false">Industrial &amp; Casting</a><span>5</span></li>
+      <li><a href="#" onclick="setCategory('materials',null);return false">Materials &amp; Specs</a><span>4</span></li>
+      <li><a href="#" onclick="setCategory('global',null);return false">Global Markets</a><span>3</span></li>
+      <li><a href="#" onclick="setCategory('defense',null);return false">Defense &amp; EMI</a><span>3</span></li>
+    </ul>
+  </div>
+
+  <div class="sb">
+    <div class="sb__title">New Articles</div>
+    <a href="https://prometheanfoam.com/resources/blog/metal-foam-filters-replace-hepa/" class="sb-item" style="padding:.45rem 0"><div class="sb-num" style="font-size:.7rem;color:var(--orange)">🆕</div><div><div class="sb-item-title">Metal Foam vs HEPA</div><span class="sb-item-cat">Dec 2024</span></div></a>
+    <a href="https://prometheanfoam.com/resources/blog/nickel-iron-foam-metal-india-market-growth/" class="sb-item" style="padding:.45rem 0"><div class="sb-num" style="font-size:.7rem;color:var(--orange)">🆕</div><div><div class="sb-item-title">India PM2.5 Market</div><span class="sb-item-cat">2024</span></div></a>
+    <a href="https://prometheanfoam.com/resources/blog/nickel-iron-foam-desert-fog-harvesting-saudi-uae-technical/" class="sb-item" style="padding:.45rem 0"><div class="sb-num" style="font-size:.7rem;color:var(--orange)">🆕</div><div><div class="sb-item-title">Saudi UAE Desert Fog</div><span class="sb-item-cat">Apr 2024</span></div></a>
+    <a href="https://prometheanfoam.com/resources/blog/foam-metal-cooling-tower-water-harvesting/" class="sb-item" style="padding:.45rem 0"><div class="sb-num" style="font-size:.7rem;color:var(--orange)">🆕</div><div><div class="sb-item-title">Cooling Tower Harvesting</div><span class="sb-item-cat">Mar 2024</span></div></a>
+    <a href="https://prometheanfoam.com/resources/blog/metal-foam-pm25-filtration-arizona-desert-dust/" class="sb-item" style="padding:.45rem 0"><div class="sb-num" style="font-size:.7rem;color:var(--orange)">🆕</div><div><div class="sb-item-title">Arizona Desert PM2.5</div><span class="sb-item-cat">2026</span></div></a>
+  </div>
+
+  <div class="cta-box">
+    <div class="sb__title" style="color:rgba(208,232,255,.3)">Test Before You Order</div>
+    <div class="cta-box__title">$79 Sample Kit</div>
+    <div class="cta-box__sub">3–5 day delivery · All applications</div>
+    <a href="https://prometheanfoam.com/samples/" class="main">Order Sample Kit →</a>
+    <a href="https://prometheanfoam.com/contact/request-quote/" class="orange">Request Free Quote</a>
+    
+    <div class="sb-contact" style="margin-top:.8rem">
+      <div>📞 </div>
+      <div>✉ <a href="mailto:sales@prometheanfoam.com">sales@prometheanfoam.com</a></div>
+    </div>
+  </div>
+
+  <div class="sb">
+    <div class="sb__title">Product Links</div>
+    <ul class="sb-cat-list">
+      <li><a href="https://prometheanfoam.com/products/pm25-metal-foam-air-filter/">PM2.5 Air Filter — $159</a></li>
+      <li><a href="https://prometheanfoam.com/products/commercial-kitchen-air-purification-net/">Kitchen Hood Filter — $179</a></li>
+      <li><a href="https://prometheanfoam.com/products/hvac-humidity-control-filter/">HVAC Humidity Filter — $219</a></li>
+      <li><a href="https://prometheanfoam.com/products/pf-160-industrial-dust-collector/">PF-160 Industrial System</a></li>
+      <li><a href="https://prometheanfoam.com/products/aluminum-casting-filters/">Casting Filters — From $55</a></li>
+      <li><a href="https://prometheanfoam.com/products/nickel-iron-foam-pricing/">Nickel &amp; Iron Foam Pricing</a></li>
+    </ul>
+  </div>
+
+</aside>
+
+</div><!-- /blog-layout -->
+</main>
+
+<!-- FOOTER -->
+<section class="pf-capture" aria-label="Subscribe to PrometheanFoam Updates">
+  <div class="pf-capture__inner">
+    <div class="pf-capture__eyebrow">Quarterly Briefing</div>
+    <h2 class="pf-capture__h">PrometheanFoam Updates</h2>
+    <p class="pf-capture__sub">Quarterly metal foam &amp; filtration applications briefing &mdash; application notes, technical updates and new product developments. No spam.</p>
+    <div class="pf-frame" data-pf-capture data-source="footer">
+      <iframe referrerpolicy="no-referrer" frameborder="0" width="100%" height="100%" src="https://zgnp-zngp.maillist-manage.com/ua/Optin?od=11287ecdb2216b&zx=1374b92d3&lD=117ea2bd4b5752086&sD=117ea2bd4b5752098" title="Subscribe to PrometheanFoam Updates" loading="lazy"></iframe>
+    </div>
+    <p class="pf-capture__micro">One email a quarter. Every subscription is confirmed by email (double opt-in) &mdash; please check your inbox to confirm. Unsubscribe anytime. Questions: <a href="mailto:sales@prometheanfoam.com">sales@prometheanfoam.com</a></p>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer__inner container">
+    <div>
+      <div class="footer__brand">Promethean<span>Foam</span></div>
+      <p class="footer__desc">ISO 9001:2015 certified manufacturer of open-cell metal foam for HVAC, commercial kitchens, PM2.5 filtration, aluminum casting, water harvesting, and industrial applications. Factory direct from Sheridan, WY. Global shipping.</p>
+      <div class="footer__contact">30 N Gould St Ste R, Sheridan, WY 82801<br>✉ <a href="mailto:sales@prometheanfoam.com">sales@prometheanfoam.com</a></div>
+    </div>
+    <div>
+      <div class="footer__col-title">Filter Products</div>
+      <ul class="footer__links">
+        <li><a href="https://prometheanfoam.com/products/pm25-metal-foam-air-filter/">PM2.5 Air Filter $159</a></li>
+        <li><a href="https://prometheanfoam.com/products/commercial-kitchen-air-purification-net/">Kitchen Hood Filter $179</a></li>
+        <li><a href="https://prometheanfoam.com/products/hvac-humidity-control-filter/">HVAC Humidity Filter $219</a></li>
+        <li><a href="https://prometheanfoam.com/products/air-purifier-replacement-filters/">Air Purifier Filters $249</a></li>
+        <li><a href="https://prometheanfoam.com/products/aluminum-casting-filters/">Casting Filters from $55</a></li>
+        <li><a href="https://prometheanfoam.com/products/pf-160-industrial-dust-collector/">PF-160 Industrial $22,888</a></li>
+        <li><a href="https://prometheanfoam.com/samples/">$79 Sample Kit</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer__col-title">Top Articles</div>
+      <ul class="footer__links">
+        <li><a href="https://prometheanfoam.com/resources/blog/metal-foam-filters-replace-hepa/">Metal Foam vs HEPA</a></li>
+        <li><a href="https://prometheanfoam.com/resources/blog/baffle-filters-vs-metal-foam-engineering-analysis/">Baffle vs Metal Foam</a></li>
+        <li><a href="https://prometheanfoam.com/resources/blog/metal-foam-hvac-game-changer/">HVAC Game Changer</a></li>
+        <li><a href="https://prometheanfoam.com/resources/blog/foam-metal-cooling-tower-water-harvesting/">Cooling Tower Guide</a></li>
+        <li><a href="https://prometheanfoam.com/resources/blog/nickel-iron-foam-metal-india-market-growth/">India PM2.5 Market</a></li>
+        <li><a href="https://prometheanfoam.com/technical-resources/material-specifications/">Material Specifications</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer__col-title">Industries &amp; Services</div>
+      <ul class="footer__links">
+        <li><a href="https://prometheanfoam.com/industries/aerospace-defense/">Aerospace &amp; Defense</a></li>
+        <li><a href="https://prometheanfoam.com/industries/aluminum-foundry/">Aluminum Foundry</a></li>
+        <li><a href="https://prometheanfoam.com/industries/data-center-applications/">Data Centers</a></li>
+        <li><a href="https://prometheanfoam.com/industries/commercial-kitchens/">Commercial Kitchens</a></li>
+        <li><a href="https://prometheanfoam.com/solutions/custom-manufacturing/">Custom Manufacturing</a></li>
+        <li><a href="https://prometheanfoam.com/contact/request-quote/">Request Quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom container">
+    <span>© 2026 PrometheanFoam · ISO 9001:2015 · ASTM E2187 · NFPA 96 · </span>
+    <span><a href="https://prometheanfoam.com/privacy-policy/" style="color:inherit">Privacy</a> · <a href="https://prometheanfoam.com/terms-of-service/" style="color:inherit">Terms</a></span>
+  </div>
+</footer>
+
+<script>
+// ── CATEGORY FILTER ──
+var currentCat = 'all';
+
+function setCategory(cat, btn) {
+  currentCat = cat;
+  // update buttons
+  document.querySelectorAll('.cat-btn').forEach(function(b) { b.classList.remove('active'); });
+  if (btn) { btn.classList.add('active'); }
+  else {
+    // find button by data match
+    document.querySelectorAll('.cat-btn').forEach(function(b) {
+      if (b.getAttribute('onclick') && b.getAttribute('onclick').includes("'" + cat + "'")) {
+        b.classList.add('active');
+      }
+    });
+  }
+  filterArticles();
+}
+
+function filterArticles() {
+  var search = (document.getElementById('searchInput').value || '').toLowerCase().trim();
+  var cards = document.querySelectorAll('#articleGrid .art-card');
+  var visible = 0;
+
+  cards.forEach(function(card) {
+    var cardCat = card.getAttribute('data-cat') || '';
+    var keywords = (card.getAttribute('data-keywords') || '') + ' ' + card.innerText.toLowerCase();
+    var catMatch = currentCat === 'all' || cardCat.indexOf(currentCat) !== -1;
+    var searchMatch = !search || keywords.indexOf(search) !== -1;
+
+    if (catMatch && searchMatch) {
+      card.style.display = '';
+      visible++;
+    } else {
+      card.style.display = 'none';
+    }
+  });
+
+  // update count label
+  var lbl = document.getElementById('filter-count');
+  if (lbl) {
+    if (currentCat !== 'all' || search) {
+      lbl.textContent = '(' + visible + ' shown)';
+    } else {
+      lbl.textContent = '';
+    }
+  }
+
+  // no results
+  var nr = document.getElementById('noResults');
+  if (nr) { nr.style.display = visible === 0 ? 'block' : 'none'; }
+
+  // scroll hint
+  if (btn && window.innerWidth < 900) {
+    var catBarEl = document.querySelector('.cat-bar');
+    if (catBarEl) { catBarEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+  }
+}
+
+// Active TOC
+var secs = document.querySelectorAll('[id]');
+var tocLinks = document.querySelectorAll('.toc a');
+window.addEventListener('scroll', function() {
+  var cur = '';
+  secs.forEach(function(s) { if (window.scrollY >= s.offsetTop - 120) cur = s.id; });
+  tocLinks.forEach(function(a) { a.classList.toggle('active', a.getAttribute('href') === '#' + cur); });
+}, { passive: true });
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a382bf4e9debadde',t:'MTc4ODkyMDc3OA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"c5055235c28248edbab7b6a05b239ecf","r":1,"spa":2}' crossorigin="anonymous"></script>
+
+<div id="pf-bar" class="pf-bar" role="complementary" aria-label="PrometheanFoam Updates subscription">
+  <div class="pf-bar__inner">
+    <p class="pf-bar__text">Metal foam &amp; filtration, quarterly &mdash; get the PrometheanFoam applications briefing.<span class="pf-bar__micro">One email a quarter. No spam. Unsubscribe anytime.</span></p>
+    <a id="pf-bar-btn" class="pf-bar__btn" href="https://zc.vg/LpWFe" target="_blank" rel="noopener">Subscribe</a>
+    <button id="pf-bar-close" class="pf-bar__close" type="button" aria-label="Dismiss">&times;</button>
+  </div>
+</div>
+<script>
+(function(){
+  function pfFire(name,source){ if(typeof gtag!=='undefined'){ try{ gtag('event',name,{source:source}); }catch(e){} } }
+  var bar=document.getElementById('pf-bar');
+  if(bar){
+    var dismissed=false;
+    try{ dismissed=!!localStorage.getItem('pfBarDismissed'); }catch(e){}
+    if(dismissed){ bar.style.display='none'; }
+    else{
+      var shown=false;
+      function show(){ if(shown) return; shown=true; bar.classList.add('pf-bar--show'); }
+      setTimeout(show,20000);
+      window.addEventListener('scroll',function(){
+        var h=document.documentElement; var max=h.scrollHeight-h.clientHeight;
+        if(max>0 && ((window.scrollY||h.scrollTop)/max)>=0.5){ show(); }
+      },{passive:true});
+      var closeBtn=document.getElementById('pf-bar-close');
+      if(closeBtn){ closeBtn.addEventListener('click',function(){ bar.classList.remove('pf-bar--show'); try{ localStorage.setItem('pfBarDismissed','1'); }catch(e){} }); }
+      var goBtn=document.getElementById('pf-bar-btn');
+      if(goBtn){ goBtn.addEventListener('click',function(){ pfFire('newsletter_signup','bottom-bar'); }); }
+    }
+  }
+  var wraps=document.querySelectorAll('[data-pf-capture]');
+  for(var i=0;i<wraps.length;i++){
+    (function(w){
+      var fired=false;
+      function fire(){ if(fired) return; fired=true; pfFire('newsletter_signup', w.getAttribute('data-source')||'footer'); }
+      w.addEventListener('pointerdown',fire);
+      window.addEventListener('blur',function(){ if(document.activeElement && w.contains(document.activeElement) && document.activeElement.tagName==='IFRAME'){ fire(); } });
+    })(wraps[i]);
+  }
+})();
+</script>
+<a href="https://wa.me/12087609817?text=Hi%2C%20I%27m%20interested%20in%20your%20metal%20foam%20products." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-track="whatsapp_float" style="position:fixed;right:18px;bottom:18px;z-index:9999;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.28)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="30" height="30" fill="#fff"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-36.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.9-25.4 5.1-12 5.1-22.3 3.7-24.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg></a></body>
+</html>
