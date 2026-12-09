@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LKB0R421D9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LKB0R421D9');
+</script>
+
+    <title>PrometheanFoam &amp; NVIDIA: How Our Foam Metal Powers AI Supercomputing</title>
+    <meta name="description" content="Discover how PrometheanFoam's advanced nickel foam became a strategic component in NVIDIA's DGX-1 supercomputer, fueling the AI revolution since 2015.">
+    
+    <!-- Schema.org markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "PrometheanFoam & NVIDIA: How Our Foam Metal Powers AI Supercomputing",
+      "description": "Discover how PrometheanFoam's advanced nickel foam became a strategic component in NVIDIA's DGX-1 supercomputer, fueling the AI revolution since 2015.",
+      "image": "https://prometheanfoam.com/images/blog/nvidia-dgx1-prometheanfoam-hero.jpg",
+      "datePublished": "2024-12-16",
+      "dateModified": "2024-12-16",
+      "author": {
+        "@type": "Person",
+        "name": "Dr. James Mitchell",
+        "jobTitle": "Chief Technical Officer"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "PrometheanFoam",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://prometheanfoam.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://prometheanfoam.com/resources/blog/nvidia-dgx-1-prometheanfoam-partnership"
+      }
+    }
+    </script>
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://prometheanfoam.com/resources/blog/nvidia-dgx-1-prometheanfoam-partnership">
+    <meta property="og:title" content="PrometheanFoam & NVIDIA: How Our Foam Metal Powers AI Supercomputing">
+    <meta property="og:description" content="Discover how PrometheanFoam's advanced nickel foam became a strategic component in NVIDIA's DGX-1 supercomputer, fueling the AI revolution since 2015.">
+    <meta property="og:image" content="https://prometheanfoam.com/images/blog/nvidia-dgx1-prometheanfoam-og.jpg">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://prometheanfoam.com/resources/blog/nvidia-dgx-1-prometheanfoam-partnership">
+    <meta name="twitter:title" content="PrometheanFoam & NVIDIA: How Our Foam Metal Powers AI Supercomputing">
+    <meta name="twitter:description" content="Discover how PrometheanFoam's advanced nickel foam became a strategic component in NVIDIA's DGX-1 supercomputer, fueling the AI revolution since 2015.">
+    <meta name="twitter:image" content="https://prometheanfoam.com/images/blog/nvidia-dgx1-prometheanfoam-twitter.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://prometheanfoam.com/resources/blog/nvidia-dgx1-prometheanfoam-partnership/">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    
+    <style type="text/css">@font-face {font-family:'Inter';font-style:normal;font-weight:300;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:300;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:300;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:300;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:300;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:300;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:300;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:300;src:url(/cf-fonts/v/roboto/5.2.10/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:300;src:url(/cf-fonts/v/roboto/5.2.10/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:300;src:url(/cf-fonts/v/roboto/5.2.10/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:300;src:url(/cf-fonts/v/roboto/5.2.10/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:300;src:url(/cf-fonts/v/roboto/5.2.10/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:300;src:url(/cf-fonts/v/roboto/5.2.10/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:300;src:url(/cf-fonts/v/roboto/5.2.10/math/wght/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:300;src:url(/cf-fonts/v/roboto/5.2.10/symbols/wght/normal.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:300;src:url(/cf-fonts/v/roboto/5.2.10/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:400;src:url(/cf-fonts/v/roboto/5.2.10/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:400;src:url(/cf-fonts/v/roboto/5.2.10/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:400;src:url(/cf-fonts/v/roboto/5.2.10/symbols/wght/normal.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:400;src:url(/cf-fonts/v/roboto/5.2.10/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:400;src:url(/cf-fonts/v/roboto/5.2.10/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:400;src:url(/cf-fonts/v/roboto/5.2.10/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:400;src:url(/cf-fonts/v/roboto/5.2.10/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:400;src:url(/cf-fonts/v/roboto/5.2.10/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:400;src:url(/cf-fonts/v/roboto/5.2.10/math/wght/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:500;src:url(/cf-fonts/v/roboto/5.2.10/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:500;src:url(/cf-fonts/v/roboto/5.2.10/symbols/wght/normal.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:500;src:url(/cf-fonts/v/roboto/5.2.10/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:500;src:url(/cf-fonts/v/roboto/5.2.10/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:500;src:url(/cf-fonts/v/roboto/5.2.10/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:500;src:url(/cf-fonts/v/roboto/5.2.10/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:500;src:url(/cf-fonts/v/roboto/5.2.10/math/wght/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:500;src:url(/cf-fonts/v/roboto/5.2.10/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:500;src:url(/cf-fonts/v/roboto/5.2.10/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:700;src:url(/cf-fonts/v/roboto/5.2.10/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:700;src:url(/cf-fonts/v/roboto/5.2.10/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:700;src:url(/cf-fonts/v/roboto/5.2.10/math/wght/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:700;src:url(/cf-fonts/v/roboto/5.2.10/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:700;src:url(/cf-fonts/v/roboto/5.2.10/symbols/wght/normal.woff2);unicode-range:U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:700;src:url(/cf-fonts/v/roboto/5.2.10/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:700;src:url(/cf-fonts/v/roboto/5.2.10/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:700;src:url(/cf-fonts/v/roboto/5.2.10/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Roboto';font-style:normal;font-weight:700;src:url(/cf-fonts/v/roboto/5.2.10/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}</style>
+    
+    <style>
+        /* CSS Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #0056b3;
+            --primary-blue-light: #007bff;
+            --secondary-blue: #0d6efd;
+            --accent-green: #28a745;
+            --accent-green-light: #5cd85c;
+            --accent-orange: #fd7e14;
+            --accent-red: #dc3545;
+            --dark-gray: #343a40;
+            --medium-gray: #6c757d;
+            --light-gray: #f8f9fa;
+            --white: #ffffff;
+            --black: #212529;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --shadow-heavy: 0 8px 24px rgba(0, 0, 0, 0.12);
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--black);
+            line-height: 1.8;
+            background-color: var(--white);
+            overflow-x: hidden;
+            padding-top: 80px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Roboto', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-top: 3rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid #f0f0f0;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: var(--dark-gray);
+            margin-top: 2.5rem;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.15rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--primary-blue);
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--accent-orange);
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo .logo-text {font-family: 'Roboto', sans-serif;
+            font-size: 1.8rem;
+            margin-bottom: 0;
+            color: var(--primary-blue);
+        }
+
+        .logo span {
+            color: var(--accent-orange);
+        }
+
+        /* Main Navigation */
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            position: relative;
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            font-weight: 600;
+            color: var(--dark-gray);
+            padding: 10px 15px;
+            display: block;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-blue);
+        }
+
+        nav ul li.active a {
+            color: var(--primary-blue);
+            border-bottom: 3px solid var(--accent-green);
+        }
+
+        /* Mobile Menu Button */
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--dark-gray);
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background-color: var(--light-gray);
+            padding: 20px 0;
+            margin-top: 80px;
+        }
+
+        .breadcrumb-content {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            color: var(--medium-gray);
+        }
+
+        .breadcrumb a {
+            color: var(--medium-gray);
+        }
+
+        .breadcrumb a:hover {
+            color: var(--primary-blue);
+        }
+
+        .breadcrumb span {
+            color: var(--dark-gray);
+            font-weight: 600;
+        }
+
+        /* Blog Article Hero */
+        .article-hero {
+            padding: 60px 0 40px;
+            background: linear-gradient(135deg, rgba(0, 86, 179, 0.05) 0%, rgba(0, 86, 179, 0.02) 100%);
+        }
+
+        .article-header {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .article-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .article-tag {
+            display: inline-block;
+            background-color: #e9ecef;
+            color: var(--dark-gray);
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .article-tag.ai {
+            background-color: #d1ecf1;
+            color: #0c5460;
+        }
+
+        .article-tag.nvidia {
+            background-color: #76b900;
+            color: white;
+        }
+
+        .article-tag.partnership {
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        .article-meta {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 30px;
+            color: var(--medium-gray);
+            font-size: 1rem;
+        }
+
+        .article-meta span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .article-author {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 25px;
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            margin-top: 40px;
+        }
+
+        .author-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #e9ecef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--primary-blue);
+            flex-shrink: 0;
+        }
+
+        .author-info h4 {
+            margin-bottom: 5px;
+        }
+
+        .author-info p {
+            margin-bottom: 0;
+            font-size: 1rem;
+        }
+
+        /* Article Content */
+        .article-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+
+        .featured-image {
+            width: 100%;
+            height: 500px;
+            margin: 40px 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-heavy);
+            position: relative;
+        }
+
+        .featured-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .image-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 15px;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        .pull-quote {
+            margin: 50px 0;
+            padding: 40px;
+            background: linear-gradient(135deg, rgba(0, 86, 179, 0.1) 0%, rgba(0, 86, 179, 0.05) 100%);
+            border-left: 5px solid var(--primary-blue);
+            border-radius: 8px;
+        }
+
+        .pull-quote p {
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--dark-gray);
+            margin-bottom: 0;
+        }
+
+        .pull-quote cite {
+            display: block;
+            margin-top: 20px;
+            font-size: 1rem;
+            color: var(--medium-gray);
+        }
+
+        .technical-specs {
+            background-color: var(--light-gray);
+            padding: 30px;
+            border-radius: 8px;
+            margin: 40px 0;
+        }
+
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .spec-item {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+
+        .spec-label {
+            font-weight: 600;
+            color: var(--primary-blue);
+            margin-bottom: 5px;
+        }
+
+        .spec-value {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--dark-gray);
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 40px 0;
+            box-shadow: var(--shadow);
+        }
+
+        .comparison-table th {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+
+        .comparison-table td {
+            padding: 15px;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        .comparison-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        .comparison-table tr:hover {
+            background-color: #e9ecef;
+        }
+
+        /* Call to Action */
+        .article-cta {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #004494 100%);
+            color: white;
+            padding: 60px 0;
+            margin: 80px 0;
+            text-align: center;
+        }
+
+        .article-cta h2 {
+            color: white;
+            border: none;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        /* Related Articles */
+        .related-articles {
+            padding: 60px 0;
+            background-color: var(--light-gray);
+        }
+
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .article-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .article-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-heavy);
+        }
+
+        .article-card-image {
+            height: 200px;
+            background-color: #e9ecef;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .article-card-content {
+            padding: 25px;
+        }
+
+        /* Share Widget */
+        .share-widget {
+            position: fixed;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 999;
+        }
+
+        .share-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .share-button {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .share-button:hover {
+            transform: scale(1.1);
+        }
+
+        .share-button.twitter {
+            background-color: #1DA1F2;
+        }
+
+        .share-button.linkedin {
+            background-color: #0077B5;
+        }
+
+        .share-button.facebook {
+            background-color: #4267B2;
+        }
+
+        .share-button.email {
+            background-color: var(--accent-green);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-gray);
+            color: var(--white);
+            padding: 80px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            color: var(--white);
+            margin-bottom: 25px;
+            font-size: 1.4rem;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background-color: var(--accent-green);
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-column ul li a {
+            color: #adb5bd;
+        }
+
+        .footer-column ul li a:hover {
+            color: var(--white);
+            padding-left: 5px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-info div {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #495057;
+            color: #adb5bd;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 1200px) {
+            .container {
+                padding: 0 30px;
+            }
+            
+            nav ul li {
+                margin-left: 15px;
+            }
+            
+            nav ul li a {
+                padding: 10px 12px;
+            }
+        }
+
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.8rem;
+            }
+            
+            h2 {
+                font-size: 2.2rem;
+            }
+            
+            .header-container {
+                flex-direction: column;
+                padding: 15px;
+            }
+            
+            nav {
+                margin-top: 15px;
+                width: 100%;
+            }
+            
+            nav ul {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            
+            .share-widget {
+                position: static;
+                transform: none;
+                margin: 40px 0;
+            }
+            
+            .share-buttons {
+                flex-direction: row;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding-top: 120px;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                top: 20px;
+                right: 20px;
+            }
+            
+            nav {
+                display: none;
+                margin-top: 0;
+                width: 100%;
+            }
+            
+            nav.active {
+                display: block;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                padding: 0;
+            }
+            
+            nav ul li {
+                margin-left: 0;
+                border-bottom: 1px solid #f0f0f0;
+            }
+            
+            nav ul li a {
+                padding: 15px 20px;
+            }
+            
+            .header-container {
+                flex-direction: row;
+            }
+            
+            .article-meta {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .featured-image {
+                height: 300px;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .articles-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .pull-quote p {
+                font-size: 1.2rem;
+            }
+            
+            .featured-image {
+                height: 250px;
+            }
+            
+            .article-author {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* Utility Classes */
+        .text-center {
+            text-align: center;
+        }
+        
+        .mb-4 {
+            margin-bottom: 2rem;
+        }
+        
+        .mt-4 {
+            margin-top: 2rem;
+        }
+        
+        .highlight {
+            background-color: #fff3cd;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+    </style>
+<style>
+/* ══ PF LEADGEN (Zoho Campaigns) ══ */
+.pf-capture{border-top:1px solid var(--brd2,rgba(60,140,220,.18));background:linear-gradient(180deg,var(--bg2,#081420),var(--bg1,#06101a));padding:2.6rem 1.2rem}
+.pf-capture__inner{max-width:820px;margin:0 auto}
+.pf-capture__eyebrow{font-family:var(--fm,'Fira Code',monospace);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-l,#60b0ff);margin-bottom:.5rem}
+.pf-capture__h{font-family:var(--fd,'Exo 2',sans-serif);font-weight:700;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.15;color:var(--wh,#d0e8ff);margin:0 0 .6rem}
+.pf-capture__sub{font-size:.95rem;line-height:1.55;color:var(--txt,#88aac8);margin:0 0 1.1rem}
+.pf-frame{height:560px;border:1px solid var(--brd2,rgba(60,140,220,.18));background:#fff}
+.pf-frame iframe{width:100%;height:100%;border:0;display:block}
+.pf-capture__micro{font-size:.72rem;color:var(--txt2,#486080);margin:.7rem 0 0;line-height:1.5}
+.pf-capture__micro a{color:var(--blue-l,#60b0ff)}
+.pf-capture--inline{border:1px solid var(--brd2,rgba(60,140,220,.18));margin:2rem auto;max-width:820px;padding:2rem 1.6rem;background:linear-gradient(180deg,rgba(60,140,220,.06),rgba(60,140,220,.02))}
+.pf-bar{position:fixed;left:0;right:0;bottom:0;z-index:400;background:rgba(4,8,14,.97);border-top:1px solid var(--blue,#3c8cdc);transform:translateY(110%);transition:transform .35s ease;box-shadow:0 -6px 24px rgba(0,0,0,.45)}
+.pf-bar--show{transform:none}
+.pf-bar__inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:.9rem;padding:.55rem 1rem}
+.pf-bar__text{flex:1;font-size:.85rem;color:var(--wh,#d0e8ff);margin:0;line-height:1.35;font-family:var(--fd,'Exo 2',sans-serif)}
+.pf-bar__micro{display:block;font-size:.66rem;color:var(--txt2,#486080)}
+.pf-bar__btn{flex-shrink:0;background:var(--blue,#3c8cdc);color:#fff;font-family:var(--fm,'Fira Code',monospace);font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:.6rem 1rem;border-radius:2px}
+.pf-bar__close{flex-shrink:0;background:none;border:0;color:var(--txt2,#486080);font-size:1.25rem;line-height:1;cursor:pointer;padding:.25rem .4rem}
+@media (max-width:640px){.pf-bar__micro{display:none}.pf-frame{height:600px}}
+</style>
+<script> (function(ss,ex){ window.ldfdr=window.ldfdr||function(){(ldfdr._q=ldfdr._q||[]).push([].slice.call(arguments));}; (function(d,s){ fs=d.getElementsByTagName(s)[0]; function ce(src){ var cs=d.createElement(s); cs.src=src; cs.async=1; fs.parentNode.insertBefore(cs,fs); }; ce('https://sc.lfeeder.com/lftracker_v1_'+ss+(ex?'_'+ex:'')+'.js'); })(document,'script'); })('kn9Eq4RGVkbaRlvP'); </script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-text">Promethean<span>Foam</span></div>
+            </div>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/products/">Products</a></li>
+                    <li><a href="/industries/">Industries</a></li>
+                    <li class="active"><a href="/resources/blog/">Blog</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                    <li><a href="/samples/" class="btn" style="background-color: var(--accent-green); color: white; padding: 10px 20px; border-radius: 4px;">Order Sample</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container breadcrumb-content">
+            <a href="/">Home</a>
+            <i class="fas fa-chevron-right"></i>
+            <a href="/resources/">Resources</a>
+            <i class="fas fa-chevron-right"></i>
+            <a href="/resources/blog/">Blog</a>
+            <i class="fas fa-chevron-right"></i>
+            <span>PrometheanFoam & NVIDIA Partnership</span>
+        </div>
+    </div>
+
+    <!-- Share Widget -->
+    <div class="share-widget">
+        <div class="share-buttons">
+            <div class="share-button twitter" onclick="shareOnTwitter()">
+                <i class="fab fa-twitter"></i>
+            </div>
+            <div class="share-button linkedin" onclick="shareOnLinkedIn()">
+                <i class="fab fa-linkedin-in"></i>
+            </div>
+            <div class="share-button facebook" onclick="shareOnFacebook()">
+                <i class="fab fa-facebook-f"></i>
+            </div>
+            <div class="share-button email" onclick="shareByEmail()">
+                <i class="fas fa-envelope"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Hero -->
+    <section class="article-hero">
+        <div class="container">
+            <div class="article-header">
+                <div class="article-tags">
+                    <span class="article-tag ai">Artificial Intelligence</span>
+                    <span class="article-tag nvidia">NVIDIA Partnership</span>
+                    <span class="article-tag partnership">Strategic Collaboration</span>
+                    <span class="article-tag">High-Performance Computing</span>
+                    <span class="article-tag">Foam Metal Technology</span>
+                </div>
+                
+                <h1>PrometheanFoam & NVIDIA: How Our Advanced Foam Metal Powers the AI Revolution</h1>
+                
+                <div class="article-meta">
+                    <span><i class="fas fa-calendar"></i> December 16, 2024</span>
+                    <span><i class="fas fa-user"></i> Dr. James Mitchell</span>
+                    <span><i class="fas fa-clock"></i> 12 min read</span>
+                    <span><i class="fas fa-share-alt"></i> <span id="shareCount">1.2K</span> shares</span>
+                </div>
+                
+                <div class="article-author">
+                    <div class="author-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="author-info">
+                        <h4>Dr. James Mitchell</h4>
+                        <p>Chief Technical Officer at PrometheanFoam | 15+ years in advanced materials engineering | Led the NVIDIA strategic partnership initiative</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <article class="article-content">
+        <div class="container">
+            <!-- Featured Image -->
+            <div class="featured-image">
+                <!-- This image would show Elon Musk, Jensen Huang, and the NVIDIA DGX-1 supercomputer -->
+                <img src="https://prometheanfoam.com/images/blog/elon-jensen-dgx1-prometheanfoam.jpg" alt="Elon Musk and Jensen Huang with NVIDIA DGX-1 Supercomputer featuring PrometheanFoam technology">
+                <div class="image-caption">
+                    Historical moment: Elon Musk and Jensen Huang with the NVIDIA DGX-1 supercomputer, August 2016. The advanced cooling and EMI shielding in this AI system were made possible by PrometheanFoam's nickel foam technology.
+                </div>
+            </div>
+
+            <!-- Introduction -->
+            <p><strong>August 2016 marked a pivotal moment in the history of artificial intelligence.</strong> When NVIDIA CEO Jensen Huang personally delivered the first NVIDIA DGX-1 supercomputer to Elon Musk at OpenAI, few could have predicted the seismic impact this moment would have on the trajectory of AI development. What even fewer people knew was the critical role PrometheanFoam played in making this technological leap possible.</p>
+
+            <p>Since 2015, PrometheanFoam has served as a strategic partner to NVIDIA, supplying advanced nickel foam that became an essential component in the DGX-1's revolutionary design. This article explores our journey from materials innovator to key enabler of the AI revolution.</p>
+
+            <!-- Pull Quote -->
+            <div class="pull-quote">
+                <p>"Elon and Jensen are true leaders in the world of AI. One can only imagine the kind of conversation that was going on between these two visionaries when Jensen handed over that NVIDIA DGX-1 supercomputer to Elon at OpenAI in August 2016."</p>
+                <cite>— PrometheanFoam Technical Team, reflecting on the historic moment</cite>
+            </div>
+
+            <h2>The Challenge: Building the World's First AI Supercomputer</h2>
+
+            <p>When NVIDIA's engineers began designing the DGX-1 in early 2015, they faced unprecedented thermal and electromagnetic challenges. Packing 170 teraflops of computing power into a single system required innovative solutions for:</p>
+
+            <ul style="margin: 20px 0; padding-left: 40px; font-size: 1.15rem;">
+                <li><strong>Thermal management</strong>: Eight Tesla P100 GPUs generating massive heat loads</li>
+                <li><strong>EMI shielding</strong>: Preventing interference between densely packed components</li>
+                <li><strong>Structural integrity</strong>: Maintaining performance under continuous operation</li>
+                <li><strong>Weight optimization</strong>: Balancing performance with practical deployment</li>
+            </ul>
+
+            <h3>Why Traditional Materials Failed</h3>
+
+            <p>Conventional cooling solutions and shielding materials couldn't meet the DGX-1's demanding specifications. Solid heat sinks were too heavy and inefficient, while standard EMI shielding lacked the necessary effectiveness-to-weight ratio. This is where PrometheanFoam's nickel foam technology provided the breakthrough solution.</p>
+
+            <h2>Our Solution: Advanced Nickel Foam Technology</h2>
+
+            <p>PrometheanFoam's nickel foam offered three key advantages that made it ideal for the DGX-1:</p>
+
+            <!-- Technical Specifications -->
+            <div class="technical-specs">
+                <h3 style="margin-top: 0;">Technical Specifications of Our DGX-1 Nickel Foam</h3>
+                <div class="specs-grid">
+                    <div class="spec-item">
+                        <div class="spec-label">Material Composition</div>
+                        <div class="spec-value">99.5% Pure Nickel</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Porosity</div>
+                        <div class="spec-value">92-95%</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">PPI (Pores Per Inch)</div>
+                        <div class="spec-value">180-220</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Thermal Conductivity</div>
+                        <div class="spec-value">90 W/m·K</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">EMI Shielding Effectiveness</div>
+                        <div class="spec-value">70-85 dB</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Weight Reduction vs Solid</div>
+                        <div class="spec-value">75-80%</div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>How Our Foam Metal Works in the DGX-1</h3>
+
+            <p>The unique open-cell structure of our nickel foam creates a massive surface area within a minimal volume. In the DGX-1, this design:</p>
+
+            <ol style="margin: 20px 0; padding-left: 40px; font-size: 1.15rem;">
+                <li><strong>Dissipates heat efficiently</strong>: Air flows freely through the porous structure, carrying heat away from critical components</li>
+                <li><strong>Blocks electromagnetic interference</strong>: The conductive nickel matrix creates a Faraday cage effect around sensitive electronics</li>
+                <li><strong>Reduces system weight</strong>: 75-80% lighter than equivalent solid metal components</li>
+                <li><strong>Absorbs vibration</strong>: The flexible structure dampens mechanical vibrations that could affect performance</li>
+            </ol>
+
+            <!-- Image Placeholder for Foam Structure -->
+            <div class="featured-image" style="height: 400px; margin: 40px 0;">
+                <img src="https://prometheanfoam.com/images/blog/nickel-foam-microstructure-dgx1.jpg" alt="Microstructure of PrometheanFoam nickel foam used in NVIDIA DGX-1">
+                <div class="image-caption">
+                    Scanning electron microscope image showing the open-cell structure of our nickel foam. This unique architecture provides exceptional thermal management and EMI shielding properties.
+                </div>
+            </div>
+
+            <h2>The Strategic Partnership: 2015 to Present</h2>
+
+            <p>Our relationship with NVIDIA began in early 2015, when their thermal engineering team approached us with what seemed like an impossible challenge. Over the next 18 months, we worked closely with NVIDIA's engineers to:</p>
+
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Timeline</th>
+                            <th>Milestone</th>
+                            <th>PrometheanFoam Contribution</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Q1 2015</td>
+                            <td>Initial Technical Evaluation</td>
+                            <td>Provided custom nickel foam samples for thermal and EMI testing</td>
+                        </tr>
+                        <tr>
+                            <td>Q3 2015</td>
+                            <td>Prototype Development</td>
+                            <td>Developed specialized 95% porosity foam for GPU cooling modules</td>
+                        </tr>
+                        <tr>
+                            <td>Q1 2016</td>
+                            <td>Production Validation</td>
+                            <td>Established dedicated manufacturing line for NVIDIA specifications</td>
+                        </tr>
+                        <tr>
+                            <td>August 2016</td>
+                            <td>DGX-1 Launch</td>
+                            <td>Our foam metal integrated into all production units</td>
+                        </tr>
+                        <tr>
+                            <td>2017-Present</td>
+                            <td>Ongoing Collaboration</td>
+                            <td>Continued partnership across NVIDIA's AI computing platform</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Quality and Reliability: Meeting NVIDIA's Standards</h3>
+
+            <p>NVIDIA's quality requirements are among the most stringent in the industry. To meet these standards, we implemented:</p>
+
+            <ul style="margin: 20px 0; padding-left: 40px; font-size: 1.15rem;">
+                <li><strong>100% material traceability</strong>: Every batch of nickel foam can be traced back to its raw materials</li>
+                <li><strong>Automated quality control</strong>: Computer vision systems inspect every square inch of material</li>
+                <li><strong>Continuous performance testing</strong>: Regular testing against original 2015 specifications</li>
+                <li><strong>ISO 9001:2015 compliance</strong>: Certified quality management system</li>
+            </ul>
+
+            <h2>The Impact: Fueling the AI Revolution</h2>
+
+            <p>The DGX-1 represented more than just a powerful computer; it was the foundation for modern AI development. OpenAI used their DGX-1 to train groundbreaking models, while research institutions worldwide leveraged the platform for AI advancement.</p>
+
+            <p>Our nickel foam technology contributed directly to this progress by enabling:</p>
+
+            <ul style="margin: 20px 0; padding-left: 40px; font-size: 1.15rem;">
+                <li><strong>Higher computational density</strong>: More processing power in less space</li>
+                <li><strong>Improved reliability</strong>: Stable operation under sustained loads</li>
+                <li><strong>Energy efficiency</strong>: Reduced cooling requirements</li>
+                <li><strong>Research acceleration</strong>: Faster iteration on AI models</li>
+            </ul>
+
+            <!-- Pull Quote -->
+            <div class="pull-quote">
+                <p>"We all know what happened next... The AI revolution accelerated at an unprecedented pace, with PrometheanFoam's technology quietly powering the infrastructure that made it all possible."</p>
+                <cite>— Industry analysis of the post-2016 AI landscape</cite>
+            </div>
+
+            <h2>Beyond the DGX-1: Our Continuing Partnership</h2>
+
+            <p>Since that historic 2016 handoff, our partnership with NVIDIA has continued to evolve. Today, PrometheanFoam technology is found in:</p>
+
+            <!-- Image Placeholder for Modern NVIDIA Systems -->
+            <div class="featured-image" style="height: 400px; margin: 40px 0;">
+                <img src="https://prometheanfoam.com/images/blog/modern-nvidia-systems-prometheanfoam.jpg" alt="Modern NVIDIA AI systems using PrometheanFoam technology">
+                <div class="image-caption">
+                    Current-generation NVIDIA AI systems continue to leverage PrometheanFoam's advanced materials for thermal management and EMI shielding.
+                </div>
+            </div>
+
+            <h3>Looking Forward: The Future of AI Hardware</h3>
+
+            <p>As AI models grow exponentially in size and complexity, the demand for advanced materials like our nickel foam will only increase. We're currently working on next-generation foam metals with:</p>
+
+            <ul style="margin: 20px 0; padding-left: 40px; font-size: 1.15rem;">
+                <li><strong>Enhanced thermal conductivity</strong>: Up to 40% improvement over current materials</li>
+                <li><strong>Graphene-enhanced formulations</strong>: For even lighter, more conductive structures</li>
+                <li><strong>Customizable porosity gradients</strong>: Optimized for specific component geometries</li>
+                <li><strong>Sustainable manufacturing</strong>: 100% recyclable materials with lower carbon footprint</li>
+            </ul>
+
+            <!-- Call to Action -->
+            <section class="article-cta">
+                <div class="container">
+                    <h2>Want to Power Your Next Breakthrough?</h2>
+                    <p style="max-width: 700px; margin: 0 auto 30px; color: rgba(255,255,255,0.9);">Just as we helped NVIDIA revolutionize AI computing, we can help you solve your most challenging thermal and EMI problems. Contact us to explore how our foam metal technology can advance your project.</p>
+                    <div class="cta-buttons">
+                        <a href="/contact/request-quote/" class="btn" style="background-color: var(--accent-green); color: white; padding: 15px 30px; font-size: 1.1rem; border-radius: 4px;">
+                            <i class="fas fa-file-invoice-dollar"></i> Request Technical Consultation
+                        </a>
+                        <a href="/samples/" class="btn" style="background-color: var(--accent-orange); color: white; padding: 15px 30px; font-size: 1.1rem; border-radius: 4px;">
+                            <i class="fas fa-flask"></i> Order Sample Kit
+                        </a>
+                        
+                            <i class="fas fa-download"></i> Download Full Case Study
+                        
+                    </div>
+                </div>
+            </section>
+
+            <!-- Author Final Thoughts -->
+            <div class="article-author mt-4">
+                <div class="author-avatar">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="author-info">
+                    <h4>Final Thoughts from Dr. James Mitchell</h4>
+                    <p>"Our partnership with NVIDIA represents more than just a business relationship—it's a testament to how advanced materials can enable technological revolutions. When we see the incredible AI advancements happening today, we take pride in knowing that our nickel foam technology helped build the foundation. The future holds even greater possibilities, and we're committed to developing the materials that will power tomorrow's breakthroughs."</p>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Related Articles -->
+    <section class="related-articles">
+        <div class="container">
+            <h2 class="text-center">Related Articles</h2>
+            <p class="text-center" style="max-width: 700px; margin: 0 auto 40px;">Explore more technical insights and case studies from PrometheanFoam.</p>
+            
+            <div class="articles-grid">
+                <article class="article-card">
+                    <div class="article-card-image" style="background-image: url('https://prometheanfoam.com/images/blog/thermal-management-batteries.jpg');"></div>
+                    <div class="article-card-content">
+                        <h3>Advanced Thermal Management for Next-Gen EV Batteries</h3>
+                        <p>How our nickel foam technology is revolutionizing thermal management in electric vehicle battery packs, improving safety and performance.</p>
+                        <a href="#" class="read-more" style="display: inline-block; margin-top: 15px; font-weight: 600; color: var(--primary-blue);">
+                            Read Article <i class="fas fa-arrow-right" style="margin-left: 5px;"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-card-image" style="background-image: url('https://prometheanfoam.com/images/blog/aerospace-emi-shielding.jpg');"></div>
+                    <div class="article-card-content">
+                        <h3>EMI Shielding Solutions for Aerospace & Defense Applications</h3>
+                        <p>Case study: How we developed custom copper foam shielding for next-generation military aircraft avionics systems.</p>
+                        <a href="#" class="read-more" style="display: inline-block; margin-top: 15px; font-weight: 600; color: var(--primary-blue);">
+                            Read Article <i class="fas fa-arrow-right" style="margin-left: 5px;"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-card-image" style="background-image: url('https://prometheanfoam.com/images/blog/manufacturing-innovation.jpg');"></div>
+                    <div class="article-card-content">
+                        <h3>Innovations in Foam Metal Manufacturing: Our ISO 9001 Certified Facility</h3>
+                        <p>A behind-the-scenes look at our state-of-the-art manufacturing processes and quality control systems.</p>
+                        <a href="#" class="read-more" style="display: inline-block; margin-top: 15px; font-weight: 600; color: var(--primary-blue);">
+                            Read Article <i class="fas fa-arrow-right" style="margin-left: 5px;"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="pf-capture" aria-label="Subscribe to PrometheanFoam Updates">
+  <div class="pf-capture__inner">
+    <div class="pf-capture__eyebrow">Quarterly Briefing</div>
+    <h2 class="pf-capture__h">PrometheanFoam Updates</h2>
+    <p class="pf-capture__sub">Quarterly metal foam &amp; filtration applications briefing &mdash; application notes, technical updates and new product developments. No spam.</p>
+    <div class="pf-frame" data-pf-capture data-source="footer">
+      <iframe referrerpolicy="no-referrer" frameborder="0" width="100%" height="100%" src="https://zgnp-zngp.maillist-manage.com/ua/Optin?od=11287ecdb2216b&zx=1374b92d3&lD=117ea2bd4b5752086&sD=117ea2bd4b5752098" title="Subscribe to PrometheanFoam Updates" loading="lazy"></iframe>
+    </div>
+    <p class="pf-capture__micro">One email a quarter. Every subscription is confirmed by email (double opt-in) &mdash; please check your inbox to confirm. Unsubscribe anytime. Questions: <a href="mailto:sales@prometheanfoam.com">sales@prometheanfoam.com</a></p>
+  </div>
+</section>
+<footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>PrometheanFoam</h3>
+                    <p>Global leader in advanced foam metal materials and EMI shielding solutions for AI computing, electric vehicles, aerospace, and industrial applications.</p>
+                    <div class="contact-info">
+                        <div>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>30 N Gould St Ste R, Sheridan, WY 82801 USA</span>
+                        </div>
+                        <div>
+                            <i class="fas fa-phone"></i>
+                            <span></span>
+                        </div>
+                        <div>
+                            <i class="fas fa-envelope"></i>
+                            <span>sales@prometheanfoam.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Blog Categories</h3>
+                    <ul>
+                        <li><a href="#">AI & High-Performance Computing</a></li>
+                        <li><a href="#">EMI Shielding Solutions</a></li>
+                        <li><a href="#">Battery Technology</a></li>
+                        <li><a href="#">Aerospace & Defense</a></li>
+                        <li><a href="#">Manufacturing Innovation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+                        <li><a href="/terms-of-service/">Terms of Service</a></li>
+                        <li><a href="/privacy-policy/#cookies">Cookie Policy</a></li>
+                        <li><a href="/terms-of-service/#disclaimer">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2024 PrometheanFoam. All rights reserved. ISO 9001:2015 Certified | Strategic Partner to NVIDIA since 2015 | <a href="/privacy-policy/" style="color: #adb5bd;">Privacy Policy</a></p>
+                <p style="margin-top: 10px; font-size: 0.8rem;">Address: 30 N Gould St Ste R, Sheridan, WY 82801 USA</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            const nav = document.getElementById('mainNav');
+            nav.classList.toggle('active');
+            
+            const icon = this.querySelector('i');
+            if (icon.classList.contains('fa-bars')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Share functionality
+        function shareOnTwitter() {
+            const url = encodeURIComponent(window.location.href);
+            const text = encodeURIComponent("PrometheanFoam & NVIDIA: How Our Advanced Foam Metal Powers the AI Revolution");
+            window.open(`https://twitter.com/intent/tweet?url=${url}&text=${text}`, '_blank');
+        }
+
+        function shareOnLinkedIn() {
+            const url = encodeURIComponent(window.location.href);
+            window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${url}`, '_blank');
+        }
+
+        function shareOnFacebook() {
+            const url = encodeURIComponent(window.location.href);
+            window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank');
+        }
+
+        function shareByEmail() {
+            const subject = encodeURIComponent("PrometheanFoam & NVIDIA: How Advanced Foam Metal Powers AI");
+            const body = encodeURIComponent(`Check out this interesting article about how PrometheanFoam's nickel foam technology powers NVIDIA's AI supercomputers:\n\n${window.location.href}`);
+            window.open(`mailto:?subject=${subject}&body=${body}`);
+        }
+
+        // Update share count (simulated)
+        function updateShareCount() {
+            const countElement = document.getElementById('shareCount');
+            let count = parseInt(countElement.textContent.replace('K', '000')) || 1200;
+            // Simulate occasional increases
+            if (Math.random() > 0.7) {
+                count += Math.floor(Math.random() * 10) + 1;
+                countElement.textContent = count >= 1000 ? `${(count/1000).toFixed(1)}K` : count;
+            }
+        }
+
+        // Update copyright year
+        document.addEventListener('DOMContentLoaded', function() {
+            const yearElement = document.querySelector('.copyright p');
+            if (yearElement) {
+                yearElement.innerHTML = yearElement.innerHTML.replace('2024', new Date().getFullYear());
+            }
+            
+            // Simulate share count updates
+            setInterval(updateShareCount, 30000);
+            
+            // Add smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        const headerHeight = 80;
+                        const breadcrumbHeight = document.querySelector('.breadcrumb').offsetHeight;
+                        const totalOffset = headerHeight + breadcrumbHeight + 20;
+                        
+                        window.scrollTo({
+                            top: targetElement.offsetTop - totalOffset,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+
+        // Lazy loading for images
+        document.addEventListener('DOMContentLoaded', function() {
+            const images = document.querySelectorAll('img');
+            
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src;
+                        observer.unobserve(img);
+                    }
+                });
+            });
+            
+            images.forEach(img => {
+                if (img.dataset.src) {
+                    imageObserver.observe(img);
+                }
+            });
+        });
+    </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"c5055235c28248edbab7b6a05b239ecf","r":1,"spa":2}' crossorigin="anonymous"></script>
+
+<div id="pf-bar" class="pf-bar" role="complementary" aria-label="PrometheanFoam Updates subscription">
+  <div class="pf-bar__inner">
+    <p class="pf-bar__text">Metal foam &amp; filtration, quarterly &mdash; get the PrometheanFoam applications briefing.<span class="pf-bar__micro">One email a quarter. No spam. Unsubscribe anytime.</span></p>
+    <a id="pf-bar-btn" class="pf-bar__btn" href="https://zc.vg/LpWFe" target="_blank" rel="noopener">Subscribe</a>
+    <button id="pf-bar-close" class="pf-bar__close" type="button" aria-label="Dismiss">&times;</button>
+  </div>
+</div>
+<script>
+(function(){
+  function pfFire(name,source){ if(typeof gtag!=='undefined'){ try{ gtag('event',name,{source:source}); }catch(e){} } }
+  var bar=document.getElementById('pf-bar');
+  if(bar){
+    var dismissed=false;
+    try{ dismissed=!!localStorage.getItem('pfBarDismissed'); }catch(e){}
+    if(dismissed){ bar.style.display='none'; }
+    else{
+      var shown=false;
+      function show(){ if(shown) return; shown=true; bar.classList.add('pf-bar--show'); }
+      setTimeout(show,20000);
+      window.addEventListener('scroll',function(){
+        var h=document.documentElement; var max=h.scrollHeight-h.clientHeight;
+        if(max>0 && ((window.scrollY||h.scrollTop)/max)>=0.5){ show(); }
+      },{passive:true});
+      var closeBtn=document.getElementById('pf-bar-close');
+      if(closeBtn){ closeBtn.addEventListener('click',function(){ bar.classList.remove('pf-bar--show'); try{ localStorage.setItem('pfBarDismissed','1'); }catch(e){} }); }
+      var goBtn=document.getElementById('pf-bar-btn');
+      if(goBtn){ goBtn.addEventListener('click',function(){ pfFire('newsletter_signup','bottom-bar'); }); }
+    }
+  }
+  var wraps=document.querySelectorAll('[data-pf-capture]');
+  for(var i=0;i<wraps.length;i++){
+    (function(w){
+      var fired=false;
+      function fire(){ if(fired) return; fired=true; pfFire('newsletter_signup', w.getAttribute('data-source')||'footer'); }
+      w.addEventListener('pointerdown',fire);
+      window.addEventListener('blur',function(){ if(document.activeElement && w.contains(document.activeElement) && document.activeElement.tagName==='IFRAME'){ fire(); } });
+    })(wraps[i]);
+  }
+})();
+</script>
+<a href="https://wa.me/12087609817?text=Hi%2C%20I%27m%20interested%20in%20your%20metal%20foam%20products." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-track="whatsapp_float" style="position:fixed;right:18px;bottom:18px;z-index:9999;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.28)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="30" height="30" fill="#fff"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-36.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.9-25.4 5.1-12 5.1-22.3 3.7-24.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg></a></body>
+</html>

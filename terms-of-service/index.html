@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | PrometheanFoam - Advanced Foam Metal Materials</title>
+    <meta name="description" content="Terms of Service for PrometheanFoam.com - B2B supplier of foam metal materials, EMI shielding solutions, nickel foam for batteries, and custom manufacturing.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary-blue: #0056b3;
+            --secondary-blue: #0d6efd;
+            --accent-green: #28a745;
+            --accent-orange: #fd7e14;
+            --dark-gray: #343a40;
+            --light-gray: #f8f9fa;
+            --text-dark: #212529;
+            --text-light: #6c757d;
+            --white: #ffffff;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--white);
+            padding-top: 80px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5 {
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            color: var(--primary-blue);
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: var(--primary-blue);
+            margin-top: 40px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: var(--dark-gray);
+            margin-top: 30px;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--primary-blue);
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--accent-orange);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent-green);
+            margin: 15px auto;
+            border-radius: 2px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            font-weight: 600;
+            text-align: center;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-green);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #218838;
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Header */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo .logo-text {font-family: 'Roboto', sans-serif;
+            font-size: 1.8rem;
+            margin-bottom: 0;
+            color: var(--primary-blue);
+        }
+
+        .logo span {
+            color: var(--accent-orange);
+        }
+
+        /* Content Styles */
+        .page-content {
+            padding: 80px 0;
+        }
+
+        .terms-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .terms-section {
+            margin-bottom: 40px;
+            padding: 25px;
+            background-color: var(--light-gray);
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+
+        ul {
+            margin-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            padding-left: 5px;
+        }
+
+        .effective-date {
+            text-align: center;
+            color: var(--text-light);
+            font-style: italic;
+            margin-bottom: 40px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-gray);
+            color: var(--white);
+            padding: 60px 0 30px;
+            margin-top: 60px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            color: var(--white);
+            margin-bottom: 25px;
+            font-size: 1.4rem;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background-color: var(--accent-green);
+        }
+
+        .footer-column ul {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-column ul li a {
+            color: #adb5bd;
+        }
+
+        .footer-column ul li a:hover {
+            color: var(--white);
+            padding-left: 5px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-info div {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #495057;
+            color: #adb5bd;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .terms-section {
+                padding: 20px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            body {
+                padding-top: 100px;
+            }
+        }
+    </style>
+<style>
+/* ══ PF LEADGEN (Zoho Campaigns) ══ */
+.pf-capture{border-top:1px solid var(--brd2,rgba(60,140,220,.18));background:linear-gradient(180deg,var(--bg2,#081420),var(--bg1,#06101a));padding:2.6rem 1.2rem}
+.pf-capture__inner{max-width:820px;margin:0 auto}
+.pf-capture__eyebrow{font-family:var(--fm,'Fira Code',monospace);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-l,#60b0ff);margin-bottom:.5rem}
+.pf-capture__h{font-family:var(--fd,'Exo 2',sans-serif);font-weight:700;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.15;color:var(--wh,#d0e8ff);margin:0 0 .6rem}
+.pf-capture__sub{font-size:.95rem;line-height:1.55;color:var(--txt,#88aac8);margin:0 0 1.1rem}
+.pf-frame{height:560px;border:1px solid var(--brd2,rgba(60,140,220,.18));background:#fff}
+.pf-frame iframe{width:100%;height:100%;border:0;display:block}
+.pf-capture__micro{font-size:.72rem;color:var(--txt2,#486080);margin:.7rem 0 0;line-height:1.5}
+.pf-capture__micro a{color:var(--blue-l,#60b0ff)}
+.pf-capture--inline{border:1px solid var(--brd2,rgba(60,140,220,.18));margin:2rem auto;max-width:820px;padding:2rem 1.6rem;background:linear-gradient(180deg,rgba(60,140,220,.06),rgba(60,140,220,.02))}
+.pf-bar{position:fixed;left:0;right:0;bottom:0;z-index:400;background:rgba(4,8,14,.97);border-top:1px solid var(--blue,#3c8cdc);transform:translateY(110%);transition:transform .35s ease;box-shadow:0 -6px 24px rgba(0,0,0,.45)}
+.pf-bar--show{transform:none}
+.pf-bar__inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:.9rem;padding:.55rem 1rem}
+.pf-bar__text{flex:1;font-size:.85rem;color:var(--wh,#d0e8ff);margin:0;line-height:1.35;font-family:var(--fd,'Exo 2',sans-serif)}
+.pf-bar__micro{display:block;font-size:.66rem;color:var(--txt2,#486080)}
+.pf-bar__btn{flex-shrink:0;background:var(--blue,#3c8cdc);color:#fff;font-family:var(--fm,'Fira Code',monospace);font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:.6rem 1rem;border-radius:2px}
+.pf-bar__close{flex-shrink:0;background:none;border:0;color:var(--txt2,#486080);font-size:1.25rem;line-height:1;cursor:pointer;padding:.25rem .4rem}
+@media (max-width:640px){.pf-bar__micro{display:none}.pf-frame{height:600px}}
+</style>
+<script> (function(ss,ex){ window.ldfdr=window.ldfdr||function(){(ldfdr._q=ldfdr._q||[]).push([].slice.call(arguments));}; (function(d,s){ fs=d.getElementsByTagName(s)[0]; function ce(src){ var cs=d.createElement(s); cs.src=src; cs.async=1; fs.parentNode.insertBefore(cs,fs); }; ce('https://sc.lfeeder.com/lftracker_v1_'+ss+(ex?'_'+ex:'')+'.js'); })(document,'script'); })('kn9Eq4RGVkbaRlvP'); </script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-text">Promethean<span>Foam</span></div>
+            </div>
+            <a href="index.html" class="btn btn-primary">Back to Home</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="page-content">
+        <div class="container">
+            <h1 class="section-title">Terms of Service</h1>
+            <p class="effective-date">Effective Date: November 2023</p>
+            
+            <div class="terms-content">
+                <div class="terms-section">
+                    <h2>Agreement to Terms</h2>
+                    <p>These Terms of Service ("Terms") govern your access to and use of the PrometheanFoam website (prometheanfoam.com) and our services as a B2B supplier of foam metal materials. By accessing our website, requesting quotes, ordering samples, or purchasing products, you agree to be bound by these Terms.</p>
+                    <p>If you are using our services on behalf of a company, you represent that you have the authority to bind that company to these Terms.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h2>Our Services</h2>
+                    <p>PrometheanFoam provides:</p>
+                    <ul>
+                        <li>Custom foam metal manufacturing and prototyping</li>
+                        <li>EMI shielding materials and solutions</li>
+                        <li>Nickel foam for battery applications</li>
+                        <li>Copper foam and nickel-plated steel strip</li>
+                        <li>Technical consultation and engineering support</li>
+                        <li>Global shipping and logistics</li>
+                    </ul>
+                    
+                    <h3>Sample Order Terms</h3>
+                    <ul>
+                        <li>A $79 sample fee is required for custom sample kits</li>
+                        <li>This fee is fully credited toward your first production order</li>
+                        <li>Samples are provided for evaluation purposes only</li>
+                        <li>Sample specifications are subject to our review and approval</li>
+                        <li>Lead time for samples is typically 3-7 business days</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h2>Ordering and Payment Terms</h2>
+                    
+                    <h3>Quotations</h3>
+                    <ul>
+                        <li>Quotes are valid for 30 days from issuance</li>
+                        <li>Prices are in US Dollars unless otherwise specified</li>
+                        <li>Minimum order quantities may apply</li>
+                        <li>Custom specifications may affect pricing and lead times</li>
+                    </ul>
+                    
+                    <h3>Payment Terms</h3>
+                    <ul>
+                        <li>Standard terms: Net 30 for approved credit customers</li>
+                        <li>New customers: Payment in advance or certified funds</li>
+                        <li>International orders: Wire transfer or credit card</li>
+                        <li>We accept payment through Stripe and bank transfers</li>
+                        <li>All payments are processed in US Dollars</li>
+                    </ul>
+                    
+                    <h3>Taxes and Duties</h3>
+                    <ul>
+                        <li>Prices do not include taxes, duties, or customs fees</li>
+                        <li>Customer is responsible for all import/export duties</li>
+                        <li>US sales tax will be added where applicable</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h2>Shipping and Delivery</h2>
+                    
+                    <h3>Shipping Terms</h3>
+                    <ul>
+                        <li>FOB Shipping Point unless otherwise agreed</li>
+                        <li>Title and risk of loss pass to buyer upon delivery to carrier</li>
+                        <li>Shipping costs are additional and will be quoted separately</li>
+                        <li>We use reputable carriers: FedEx, UPS, DHL for international</li>
+                    </ul>
+                    
+                    <h3>Delivery Times</h3>
+                    <ul>
+                        <li>Standard lead times: 2-4 weeks for production quantities</li>
+                        <li>Expedited production available at additional cost</li>
+                        <li>Lead times are estimates and not guarantees</li>
+                        <li>Custom materials may require longer lead times</li>
+                    </ul>
+                    
+                    <h3>International Shipping</h3>
+                    <ul>
+                        <li>We ship globally to 50+ countries</li>
+                        <li>Export compliance is customer's responsibility</li>
+                        <li>Additional documentation may be required for certain countries</li>
+                        <li>Some materials may be subject to export restrictions</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h2>Quality Assurance and Returns</h2>
+                    
+                    <h3>Quality Standards</h3>
+                    <ul>
+                        <li>All materials meet specified technical requirements</li>
+                        <li>Certificates of Compliance available upon request</li>
+                        <li>ISO 9001:2015 quality management system</li>
+                        <li>Material test reports provided with shipments</li>
+                    </ul>
+                    
+                    <h3>Returns Policy</h3>
+                    <ul>
+                        <li>Custom manufactured materials are non-returnable</li>
+                        <li>Standard stock items may be returned within 30 days (15% restocking fee)</li>
+                        <li>Materials must be in original, unopened condition</li>
+                        <li>Defective materials will be replaced at our expense</li>
+                        <li>Return authorization required prior to return</li>
+                    </ul>
+                    
+                    <h3>Warranty</h3>
+                    <ul>
+                        <li>Materials are warranted to meet published specifications</li>
+                        <li>Warranty period: 90 days from shipment date</li>
+                        <li>Warranty does not cover normal wear and tear or improper use</li>
+                        <li>Our liability is limited to replacement of defective materials</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h2>Intellectual Property</h2>
+                    
+                    <h3>Our Intellectual Property</h3>
+                    <ul>
+                        <li>All website content, logos, and trademarks are our property</li>
+                        <li>Technical data sheets and specifications are proprietary</li>
+                        <li>Manufacturing processes and formulations are trade secrets</li>
+                        <li>No license is granted except for use of purchased materials</li>
+                    </ul>
+                    
+                    <h3>Customer Intellectual Property</h3>
+                    <ul>
+                        <li>Customer designs and specifications remain customer property</li>
+                        <li>We maintain confidentiality of customer information</li>
+                        <li>We will not use customer designs for other customers without permission</li>
+                        <li>NDA available for sensitive projects</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h2>Limitation of Liability</h2>
+                    
+                    <h3>General Limitations</h3>
+                    <ul>
+                        <li>We are not liable for consequential, incidental, or special damages</li>
+                        <li>Total liability limited to purchase price of materials</li>
+                        <li>No liability for delays beyond our reasonable control</li>
+                        <li>Materials are provided "as is" without additional warranties</li>
+                    </ul>
+                    
+                    <h3>Indemnification</h3>
+                    <p>You agree to indemnify and hold harmless PrometheanFoam from any claims arising from your use of our materials, including but not limited to improper application, failure to follow safety guidelines, or infringement of third-party rights.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h2>Confidentiality</h2>
+                    <ul>
+                        <li>Both parties agree to maintain confidentiality of business information</li>
+                        <li>Technical specifications and pricing are confidential</li>
+                        <li>Confidentiality survives termination of business relationship</li>
+                        <li>Exceptions: Publicly available information or legally required disclosure</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h2>Force Majeure</h2>
+                    <p>We are not liable for delays or failures in performance resulting from causes beyond our reasonable control, including but not limited to acts of God, war, terrorism, labor disputes, material shortages, transportation delays, or government actions.</p>
+                </div>
+
+                <div class="terms-section">
+                    <h2>Governing Law and Dispute Resolution</h2>
+                    
+                    <h3>Governing Law</h3>
+                    <ul>
+                        <li>These Terms are governed by Wyoming law, USA</li>
+                        <li>UN Convention on Contracts for the International Sale of Goods does not apply</li>
+                    </ul>
+                    
+                    <h3>Dispute Resolution</h3>
+                    <ul>
+                        <li>Disputes will be resolved through good faith negotiations</li>
+                        <li>If unresolved, disputes will be settled in Wyoming courts</li>
+                        <li>Each party bears its own legal fees</li>
+                        <li>No class action or consolidated claims permitted</li>
+                    </ul>
+                </div>
+
+                <div class="terms-section">
+                    <h2>Changes to Terms</h2>
+                    <p>We reserve the right to modify these Terms at any time. We will notify you of material changes by posting the updated Terms on our website. Your continued use of our services after changes constitutes acceptance of the new Terms.</p>
+                </div>
+
+                <div class="terms-section" style="background-color: #f0f8ff; border-left: 4px solid var(--primary-blue);">
+                    <h2>Contact Information</h2>
+                    <p>For questions about these Terms or our services:</p>
+                    
+                    <div class="contact-info" style="margin-top: 20px;">
+                        <div>
+                            <i class="fas fa-envelope"></i>
+                            <span><strong>Sales:</strong> sales@prometheanfoam.com</span>
+                        </div>
+                        <div>
+                            <i class="fas fa-envelope"></i>
+                            <span><strong>Legal:</strong> legal@prometheanfoam.com</span>
+                        </div>
+                        
+                        <div>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span><strong>Address:</strong> 30 N Gould St Ste R, Sheridan, WY 82801 USA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <section class="pf-capture" aria-label="Subscribe to PrometheanFoam Updates">
+  <div class="pf-capture__inner">
+    <div class="pf-capture__eyebrow">Quarterly Briefing</div>
+    <h2 class="pf-capture__h">PrometheanFoam Updates</h2>
+    <p class="pf-capture__sub">Quarterly metal foam &amp; filtration applications briefing &mdash; application notes, technical updates and new product developments. No spam.</p>
+    <div class="pf-frame" data-pf-capture data-source="footer">
+      <iframe referrerpolicy="no-referrer" frameborder="0" width="100%" height="100%" src="https://zgnp-zngp.maillist-manage.com/ua/Optin?od=11287ecdb2216b&zx=1374b92d3&lD=117ea2bd4b5752086&sD=117ea2bd4b5752098" title="Subscribe to PrometheanFoam Updates" loading="lazy"></iframe>
+    </div>
+    <p class="pf-capture__micro">One email a quarter. Every subscription is confirmed by email (double opt-in) &mdash; please check your inbox to confirm. Unsubscribe anytime. Questions: <a href="mailto:sales@prometheanfoam.com">sales@prometheanfoam.com</a></p>
+  </div>
+</section>
+<footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>PrometheanFoam</h3>
+                    <p>Global supplier of advanced foam metal materials and EMI shielding solutions for electric vehicles, battery manufacturing, aerospace, and industrial applications.</p>
+                    <div class="contact-info">
+                        <div>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>30 N Gould St Ste R, Sheridan, WY 82801 USA</span>
+                        </div>
+                        <div>
+                            <i class="fas fa-phone"></i>
+                            <span></span>
+                        </div>
+                        <div>
+                            <i class="fas fa-envelope"></i>
+                            <span>sales@prometheanfoam.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#products">Products</a></li>
+                        <li><a href="index.html#sample">Samples</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 PrometheanFoam. All rights reserved. | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms-of-service.html">Terms of Service</a></p>
+                <p style="margin-top: 10px; font-size: 0.8rem;">Address: 30 N Gould St Ste R, Sheridan, WY 82801 USA</p>
+            </div>
+        </div>
+    </footer>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"c5055235c28248edbab7b6a05b239ecf","r":1,"spa":2}' crossorigin="anonymous"></script>
+
+<div id="pf-bar" class="pf-bar" role="complementary" aria-label="PrometheanFoam Updates subscription">
+  <div class="pf-bar__inner">
+    <p class="pf-bar__text">Metal foam &amp; filtration, quarterly &mdash; get the PrometheanFoam applications briefing.<span class="pf-bar__micro">One email a quarter. No spam. Unsubscribe anytime.</span></p>
+    <a id="pf-bar-btn" class="pf-bar__btn" href="https://zc.vg/LpWFe" target="_blank" rel="noopener">Subscribe</a>
+    <button id="pf-bar-close" class="pf-bar__close" type="button" aria-label="Dismiss">&times;</button>
+  </div>
+</div>
+<script>
+(function(){
+  function pfFire(name,source){ if(typeof gtag!=='undefined'){ try{ gtag('event',name,{source:source}); }catch(e){} } }
+  var bar=document.getElementById('pf-bar');
+  if(bar){
+    var dismissed=false;
+    try{ dismissed=!!localStorage.getItem('pfBarDismissed'); }catch(e){}
+    if(dismissed){ bar.style.display='none'; }
+    else{
+      var shown=false;
+      function show(){ if(shown) return; shown=true; bar.classList.add('pf-bar--show'); }
+      setTimeout(show,20000);
+      window.addEventListener('scroll',function(){
+        var h=document.documentElement; var max=h.scrollHeight-h.clientHeight;
+        if(max>0 && ((window.scrollY||h.scrollTop)/max)>=0.5){ show(); }
+      },{passive:true});
+      var closeBtn=document.getElementById('pf-bar-close');
+      if(closeBtn){ closeBtn.addEventListener('click',function(){ bar.classList.remove('pf-bar--show'); try{ localStorage.setItem('pfBarDismissed','1'); }catch(e){} }); }
+      var goBtn=document.getElementById('pf-bar-btn');
+      if(goBtn){ goBtn.addEventListener('click',function(){ pfFire('newsletter_signup','bottom-bar'); }); }
+    }
+  }
+  var wraps=document.querySelectorAll('[data-pf-capture]');
+  for(var i=0;i<wraps.length;i++){
+    (function(w){
+      var fired=false;
+      function fire(){ if(fired) return; fired=true; pfFire('newsletter_signup', w.getAttribute('data-source')||'footer'); }
+      w.addEventListener('pointerdown',fire);
+      window.addEventListener('blur',function(){ if(document.activeElement && w.contains(document.activeElement) && document.activeElement.tagName==='IFRAME'){ fire(); } });
+    })(wraps[i]);
+  }
+})();
+</script>
+<a href="https://wa.me/12087609817?text=Hi%2C%20I%27m%20interested%20in%20your%20metal%20foam%20products." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-track="whatsapp_float" style="position:fixed;right:18px;bottom:18px;z-index:9999;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.28)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="30" height="30" fill="#fff"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-36.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.9-25.4 5.1-12 5.1-22.3 3.7-24.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg></a></body>
+</html>
